@@ -1,0 +1,31 @@
+{
+  "title": "India Dev Billing Matrix",
+  "purpose": "Product-specific billing, payments, tax documentation and data residency for developers in India.",
+  "kind": "billing",
+  "categories": [
+    "Cloud compute",
+    "GPU and AI APIs",
+    "Developer platforms",
+    "Databases and storage",
+    "Merchant acceptance"
+  ],
+  "metadata_fields": [
+    "provider",
+    "product",
+    "billing_entity",
+    "account_eligibility",
+    "currency",
+    "initial_payment",
+    "manual_payment",
+    "recurring_payment",
+    "upi_autopay_rupay_cards",
+    "gst_invoice",
+    "storage_region",
+    "processing_inference",
+    "backups",
+    "logs_support_subprocessors",
+    "limitations",
+    "evidence_class"
+  ],
+  "launch_gate": "30 product-level records; merchant acceptance separate from SaaS payments"
+}
