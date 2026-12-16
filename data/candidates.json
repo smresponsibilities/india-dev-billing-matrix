@@ -22,5 +22,119 @@
     "status": "under-review",
     "reason": "DigitalOcean: India tax documentation specifies USD invoices; India-issued cards must enable international transactions per https://docs.digitalocean.com/platform/billing/manage-payment-methods/. Confirm product-level scope; no payment tested.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.cloud.google.com/billing/docs/resources/upi-payment-india",
+    "status": "under-review",
+    "reason": "Google Cloud: qualified India organizations may use UPI manual or recurring payments; INR eligibility https://docs.cloud.google.com/billing/docs/how-to/payment-methods; India identity verification https://docs.cloud.google.com/billing/docs/how-to/create-billing-account; tax depends on contracting entity https://docs.cloud.google.com/billing/docs/resources/vat-overview. Do not generalize to all accounts; no payment tested.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/cost-management-billing/understand/pay-bill",
+    "status": "under-review",
+    "reason": "Azure India billing official docs: UPI and NetBanking alternate methods for MOSP; UPI also supported for MCA accounts. Distinguish one-time bill payment from recurring automatic payment and account type. No transaction tested; tax and invoice entity need separate evidence.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.digitalocean.com/platform/billing/manage-payment-methods/",
+    "status": "under-review",
+    "reason": "Supplementary DigitalOcean payment evidence, official documentation last verified 2026-07-30: Indian cards require international transaction enablement; virtual, electron and prepaid cards not accepted; default method charged automatically each billing cycle. Google Pay wallet option does not establish Indian UPI support. Existing India tax candidate remains separate; consolidate by product at admission, not a second provider. No payment tested.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://developers.cloudflare.com/billing/understand/sales-tax/",
+    "status": "under-review",
+    "reason": "Cloudflare India GST: vendor confirms GST registration from 2023-10-01 and requests customers update full billing address and GST ID. Billing profile instructions https://developers.cloudflare.com/billing/get-started/update-billing-info/. India payment method eligibility, currency and actual invoice not tested; do not infer UPI support.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.catalyst.zoho.com/en/deployment-and-billing/billing/setting-up-payment/",
+    "status": "under-review",
+    "reason": "Zoho Catalyst official payment documentation updated 2026-12-09: local currency payments, INR/India account GSTIN or individual/non-registered business declaration, India DC may offer UPI, debit card and net banking and non-recurring modes. Pay-as-you-go and subscription distinguished. Do not infer recurring UPI eligibility; actual checkout and invoices untested. Pricing https://catalyst.zoho.com/pricing.html.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.vultr.com/support/platform/billing/does-vultr-collect-vat-or-sales-tax",
+    "status": "under-review",
+    "reason": "Vultr official documentation lists India 18% tax; USD-only invoicing https://docs.vultr.com/support/platform/billing/does-vultr-support-local-currency-invoicing ; payment methods https://docs.vultr.com/support/platform/billing/what-payment-methods-do-you-accept ; Apple Pay/Google Pay unsupported https://docs.vultr.com/support/platform/billing/are-apple-pay-or-google-pay-accepted-on-vultr . India-specific recurring card success, UPI and actual GST invoice not tested.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.hetzner.com/general/billing-and-account-management/billing-at-hetzner/payment-overview/",
+    "status": "under-review",
+    "reason": "Hetzner payment docs updated 2026-11-10: card (Visa, Mastercard, AMEX, UnionPay; automatic except UnionPay), manual bank transfer and PayPal; methods vary by country and account, SEPA EUR only. VAT docs https://docs.hetzner.com/general/billing-and-account-management/billing-at-hetzner/value-added-tax/ list other non-EU countries without vendor VAT, India not separately listed; does not establish Indian GST obligations. Indian account payment eligibility, INR currency, recurring card success and invoices untested.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.frappe.io/cloud/billing/bill-payments",
+    "status": "under-review",
+    "reason": "Frappe Cloud official docs: India-only UPI Autopay monthly mandate, INR 1 authorization charge, INR 100000 maximum mandate, invoices exceeding mandate not auto-debited; GST applies to Indian customers. Manual alternatives and account-specific currency/actual invoice require further verification. No transaction performed.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://vercel.com/docs/pricing/taxes",
+    "status": "under-review",
+    "reason": "Official Vercel tax docs last updated 2026-09-19: displayed prices USD excluding taxes; international VAT/GST collection rollout from 2026-04-01 where required, jurisdiction registration and billing-address dependent. Pro card automatic payment docs https://vercel.com/docs/plans/pro-plan/billing. India-specific registration, GST rate, GSTIN handling and recurring card/UPI success not established; no transaction tested.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.e2enetworks.com/myaccount/billing/get-started/",
+    "status": "under-review",
+    "reason": "Official E2E Cloud billing docs: INR accounts use Razorpay cards, net banking, UPI and wallets; one infra credit equals INR 1 before GST; USD accounts use Stripe card gateway. FAQ https://docs.e2enetworks.com/myaccount/billing/faq/ also describes virtual account bank transfer. Postpaid invoice payment https://docs.e2enetworks.com/myaccount/billing/how-to/pay-an-invoice/. Actual transaction, recurring mandate and invoice validation pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.railway.com/pricing/faqs",
+    "status": "under-review",
+    "reason": "Railway official pricing FAQ documents future-invoice billing address/Tax ID fields, location-dependent tax collection, payment retries, invoice reissuance and no-card free plan. General payment/plan policy https://docs.railway.com/pricing/plans. No India-specific GST registration, UPI, INR billing or Indian card acceptance established; no transaction performed.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://cloudnx.in/vps-india-upi-gst",
+    "status": "under-review",
+    "reason": "Official CloudNx vendor page reviewed 2026-12-16 documents Mumbai region, INR prepaid wallet, UPI/card/netbanking minimum INR 100 plus 18% GST, usage billed per minute, PDF tax invoice and GSTIN field. Optional automatic top-ups not established as UPI mandates. Dedicated IPv4 add-on versus shared IPv4 access documented. Vendor claims only; verify company, actual checkout, invoice and availability.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://deployshed.com/docs/billing",
+    "status": "under-review",
+    "reason": "Official deployshed billing docs reviewed 2026-12-16: INR Hobby 400/month and Pro 1499/month, UPI AutoPay/card mandates through Razorpay, maximum INR 15000 per debit, usage charge trigger INR 1500, GST 18% where applicable, GSTIN and invoice support. Free app compute runs on user-provided laptop except static sites. Vendor claims; company identity, actual checkout and invoice not tested.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://techdocs.akamai.com/cloud-computing/docs/tax-information",
+    "status": "under-review",
+    "reason": "Akamai Cloud (Linode) official tax page search index documents India GST 18% since 2019-10-01; direct page fetch failed, recheck before admission. Official billing FAQ https://techdocs.akamai.com/cloud-computing/docs/billing-faqs confirms USD-only payments, major cards, Google Pay and PayPal generally, invoice tax ID via billing contact. Recurring method docs https://techdocs.akamai.com/cloud-computing/docs/manage-payment-methods. Indian card acceptance and UPI unverified; Google Pay not proof of UPI. No transaction.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.hostinger.com/support/1583236-what-payment-methods-are-available-at-hostinger/",
+    "status": "under-review",
+    "reason": "Hostinger India INR checkout supports UPI/card AutoPay mandates; mandate maximum is not the amount charged. Official invoice docs https://www.hostinger.com/support/5401907-how-to-download-invoices-for-hostinger-purchases/ establish Indian GST invoices for valid tax IDs; details must precede payment and issued invoices cannot be modified. Product-specific renewal terms and actual transaction untested.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.godaddy.com/en-in/help/payment-methods-we-accept-for-purchases-8061",
+    "status": "under-review",
+    "reason": "GoDaddy India official payment docs include UPI via CCAvenue. Tax collection in India documented https://www.godaddy.com/en-in/help/godaddy-taxes-outside-the-united-states-24726 and tax ID configuration https://www.godaddy.com/en-in/help/add-my-tax-id-40686. Actual checkout, recurring UPI, tax invoice eligibility and product-specific renewal behavior untested.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://virtualcloud.in/kb-gst-invoice-billing.html",
+    "status": "under-review",
+    "reason": "Official vendor billing guide reviewed 2026-12-16: INR, UPI, 18% GST, GSTIN before invoice generation, PDF invoices and wallet/account-credit renewal. Explicitly no saved card or UPI AutoPay mandates. Product-dependent refund and renewal terms; vendor claims not transaction-tested.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.bigrock.in/support.php?action=payment_options",
+    "status": "under-review",
+    "reason": "BigRock India official payment options document UPI and GST on local transactions; GSTIN invoice policy https://www.bigrock.in/help/article/GST-FAQs and invoice download https://www.bigrock.in/help/article/Download-or-Print-your-Invoices-or-Receipts-in-BigRock. Verify product-specific renewal methods, actual checkout and invoices; no transaction performed.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.oracle.com/in/cloud/free/faq/",
+    "status": "under-review",
+    "reason": "Oracle OCI India free-tier FAQ documents card verification and temporary authorization holds typically released in 3–5 days; credit cards and credit-like debit cards accepted, PIN debit, virtual, single-use and prepaid cards excluded. Paid account India-specific recurring payment, INR invoicing, GSTIN and UPI not established; no account creation or payment tested.",
+    "checked_on": "2026-12-16"
   }
 ]
