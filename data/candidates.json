@@ -226,5 +226,17 @@
     "status": "under-review",
     "reason": "Claude paid web subscriptions: official billing FAQ reviewed 2026-12-16 limits payment to credit/debit cards, distinguishes Apple/Google app-store billing. India supported https://www.anthropic.com/legal/supported-regions. Invoice rules https://support.claude.com/en/articles/16607638-understanding-your-pro-max-or-ultra-plan-invoices dated 2026-11-06 describe billing-address-based taxes, prospective tax ID updates and currency change via resubscription. India-specific settlement currency, mandate success, GSTIN and invoice issuer unverified; API separate. No purchase.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.notion.com/help/sales-tax",
+    "status": "under-review",
+    "reason": "Notion official India tax section retrieved 2026-12-16 states GST applies to Indian consumers; business users supplying a valid GST number are not charged GST on subsequent invoices. General web payment methods https://www.notion.com/help/payment-methods include cards, Apple Pay, Google Pay and Stripe Link; wallet support is not evidence of Indian UPI. App-store billing separate. INR settlement, India-specific card mandate, invoice entity and actual checkout unverified.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://support.claude.com/en/articles/8977456-how-do-i-pay-for-my-claude-api-usage",
+    "status": "under-review",
+    "reason": "Claude API/Console distinct from paid Claude web plan: official docs retrieved 2026-12-16 describe prepaid credits, optional threshold auto-reload, one-year expiry and monthly invoicing for contracted organizations. https://support.claude.com/en/articles/16608069-understanding-your-claude-api-invoices documents receipts, Stripe invoicing and prospective-only billing detail changes. India supported per https://www.anthropic.com/legal/supported-regions; India-specific settlement currency, card mandate, GSTIN, invoice entity and UPI unverified. No purchase performed.",
+    "checked_on": "2026-12-16"
   }
 ]
