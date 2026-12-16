@@ -172,5 +172,23 @@
     "status": "under-review",
     "reason": "OpenAI API Platform (distinct from ChatGPT web subscriptions): official https://help.openai.com/en/articles/10421635-multicurrency-billing states API credit purchases USD-only; API billing article distinguishes prepaid credits, automatic card charges and Enterprise invoicing. India-specific card mandate eligibility, GSTIN, contracting entity and UPI not established; no purchase tested.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.gitlab.com/subscriptions/gitlab_com/gitlab_subscription_troubleshooting/",
+    "status": "under-review",
+    "reason": "GitLab subscriptions: official India-specific documentation identifies RBI e-mandate noncompliance as a possible cause of card decline and names authorized local resellers Datamato and FineShift as alternatives. https://docs.gitlab.com/subscriptions/billing_account/ documents credit cards, automatic renewal, editable tax ID, and reseller-issued invoices. INR settlement, UPI, GSTIN validation and specific Indian card acceptance not established; no purchase tested.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://supabase.com/docs/guides/platform/billing-faq",
+    "status": "under-review",
+    "reason": "Supabase: official billing FAQ confirms jurisdiction-dependent indirect tax and Tax ID entry for GST-registered organizations. https://supabase.com/docs/guides/platform/get-set-up-for-billing documents upfront credit balance top-ups as alternative to monthly card charges; https://supabase.com/changelog/44968-upcoming-tax-collection-on-supabase-invoices documents tax rollout. India-specific currency, card mandates, GSTIN acceptance, tax invoice details and UPI unverified; no purchase tested.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.docker.com/subscription-billing/manage/payment-method/",
+    "status": "under-review",
+    "reason": "Docker paid subscriptions: official documentation specifies USD charges and card networks Visa, Mastercard, Amex, Discover, JCB, Diners and UnionPay; Stripe Link and US-bank ACH also listed. https://docs.docker.com/faqs/subscription-billing/ describes manual payment retry and limited annual renewal invoicing; India GST collection is not established by its listed tax jurisdictions. Indian card mandate, RuPay, UPI and GSTIN invoice eligibility unverified; no purchase tested.",
+    "checked_on": "2026-12-16"
   }
 ]
