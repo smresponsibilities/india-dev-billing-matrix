@@ -352,5 +352,53 @@
     "status": "under-review",
     "reason": "GST treatment varies by contracting entity and GSTIN. Unknown fields remain under review.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://firebase.google.com/docs/firestore/locations",
+    "status": "under-review",
+    "reason": "Regional Firestore locations include Mumbai and Delhi. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://firebase.google.com/docs/functions/locations",
+    "status": "under-review",
+    "reason": "Mumbai and Delhi supported only for second-generation functions. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://firebase.google.com/docs/database/locations",
+    "status": "under-review",
+    "reason": "Complete listed database regions: Iowa, Belgium, Singapore. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://firebase.google.com/docs/storage/locations",
+    "status": "under-review",
+    "reason": "Bucket location rules depend on default bucket naming and provisioning. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.cloud.google.com/storage/docs/locations",
+    "status": "under-review",
+    "reason": "Mumbai and Delhi regional bucket options. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://firebase.google.com/docs/projects/billing/firebase-pricing-plans",
+    "status": "under-review",
+    "reason": "Spark no-cost and Blaze pay-as-you-go; Blaze links underlying Google Cloud billing account. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.cloud.google.com/workflows/docs/locations",
+    "status": "under-review",
+    "reason": "Mumbai listed service location. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.cloud.google.com/logging/docs/region-support",
+    "status": "under-review",
+    "reason": "Mumbai location for log buckets. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
   }
 ]

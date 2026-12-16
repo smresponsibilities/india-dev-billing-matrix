@@ -403,6 +403,62 @@
       "scope": "USD-only invoices; GSTIN and reverse charge mechanism",
       "observed_on": "2026-12-16",
       "kind": "official"
+    },
+    {
+      "id": "firebase-firestore-locations",
+      "url": "https://firebase.google.com/docs/firestore/locations",
+      "scope": "Regional Firestore locations include Mumbai and Delhi",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "firebase-functions-locations",
+      "url": "https://firebase.google.com/docs/functions/locations",
+      "scope": "Mumbai and Delhi supported only for second-generation functions",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "firebase-rtdb-locations",
+      "url": "https://firebase.google.com/docs/database/locations",
+      "scope": "Complete listed database regions: Iowa, Belgium, Singapore",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "firebase-storage-locations",
+      "url": "https://firebase.google.com/docs/storage/locations",
+      "scope": "Bucket location rules depend on default bucket naming and provisioning",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "gcs-locations",
+      "url": "https://docs.cloud.google.com/storage/docs/locations",
+      "scope": "Mumbai and Delhi regional bucket options",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "firebase-pricing-plans",
+      "url": "https://firebase.google.com/docs/projects/billing/firebase-pricing-plans",
+      "scope": "Spark no-cost and Blaze pay-as-you-go; Blaze links underlying Google Cloud billing account",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "gcp-workflows-locations",
+      "url": "https://docs.cloud.google.com/workflows/docs/locations",
+      "scope": "Mumbai listed service location",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "gcp-logging-locations",
+      "url": "https://docs.cloud.google.com/logging/docs/region-support",
+      "scope": "Mumbai location for log buckets",
+      "observed_on": "2026-12-16",
+      "kind": "official"
     }
   ],
   "records": [
@@ -3136,7 +3192,260 @@
         ]
       },
       "contradictions": []
+    },
+    {
+      "id": "firebase-firestore",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "Google Firebase",
+        "product": "Cloud Firestore",
+        "currency": null,
+        "billing_mode": null,
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": "Mumbai and Delhi regional databases supported; chosen database location, not blanket project residency",
+        "merchant_upi_acceptance": null,
+        "merchant_card_acceptance": null,
+        "merchant_fee_terms": null,
+        "merchant_payout_eligibility": null,
+        "merchant_payout_currency": null
+      },
+      "evidence": {
+        "provider": [
+          "firebase-firestore-locations"
+        ],
+        "product": [
+          "firebase-firestore-locations"
+        ],
+        "data_residency": [
+          "firebase-firestore-locations"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "firebase-cloud-functions-gen2",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "Google Firebase",
+        "product": "Cloud Functions second generation",
+        "currency": null,
+        "billing_mode": null,
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": "Mumbai and Delhi supported for generation 2 only; event source and function region may differ",
+        "merchant_upi_acceptance": null,
+        "merchant_card_acceptance": null,
+        "merchant_fee_terms": null,
+        "merchant_payout_eligibility": null,
+        "merchant_payout_currency": null
+      },
+      "evidence": {
+        "provider": [
+          "firebase-functions-locations"
+        ],
+        "product": [
+          "firebase-functions-locations"
+        ],
+        "data_residency": [
+          "firebase-functions-locations"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "firebase-realtime-database",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "Google Firebase",
+        "product": "Realtime Database",
+        "currency": null,
+        "billing_mode": null,
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": "Documented instance locations Iowa, Belgium and Singapore; no Indian region listed",
+        "merchant_upi_acceptance": null,
+        "merchant_card_acceptance": null,
+        "merchant_fee_terms": null,
+        "merchant_payout_eligibility": null,
+        "merchant_payout_currency": null
+      },
+      "evidence": {
+        "provider": [
+          "firebase-rtdb-locations"
+        ],
+        "product": [
+          "firebase-rtdb-locations"
+        ],
+        "data_residency": [
+          "firebase-rtdb-locations"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "firebase-cloud-storage",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "Google Firebase",
+        "product": "Cloud Storage for Firebase",
+        "currency": null,
+        "billing_mode": null,
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": "New default buckets and additional buckets can select Cloud Storage locations including Mumbai and Delhi; legacy default bucket constraints differ",
+        "merchant_upi_acceptance": null,
+        "merchant_card_acceptance": null,
+        "merchant_fee_terms": null,
+        "merchant_payout_eligibility": null,
+        "merchant_payout_currency": null
+      },
+      "evidence": {
+        "provider": [
+          "firebase-storage-locations"
+        ],
+        "product": [
+          "firebase-storage-locations"
+        ],
+        "data_residency": [
+          "firebase-storage-locations",
+          "gcs-locations"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "firebase-blaze",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "Google Firebase",
+        "product": "Blaze project billing",
+        "currency": null,
+        "billing_mode": "Pay-as-you-go via linked Google Cloud billing account; Spark is separate no-cost plan",
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": null,
+        "merchant_upi_acceptance": null,
+        "merchant_card_acceptance": null,
+        "merchant_fee_terms": null,
+        "merchant_payout_eligibility": null,
+        "merchant_payout_currency": null
+      },
+      "evidence": {
+        "provider": [
+          "firebase-pricing-plans"
+        ],
+        "product": [
+          "firebase-pricing-plans"
+        ],
+        "billing_mode": [
+          "firebase-pricing-plans"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "gcp-workflows",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "Google Cloud",
+        "product": "Workflows",
+        "currency": null,
+        "billing_mode": null,
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": "Mumbai service location listed; other processing and external endpoints not guaranteed",
+        "merchant_upi_acceptance": null,
+        "merchant_card_acceptance": null,
+        "merchant_fee_terms": null,
+        "merchant_payout_eligibility": null,
+        "merchant_payout_currency": null
+      },
+      "evidence": {
+        "provider": [
+          "gcp-workflows-locations"
+        ],
+        "product": [
+          "gcp-workflows-locations"
+        ],
+        "data_residency": [
+          "gcp-workflows-locations"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "gcp-cloud-logging",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "Google Cloud",
+        "product": "Cloud Logging",
+        "currency": null,
+        "billing_mode": null,
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": "Mumbai selectable for log buckets; default and other resource locations require separate verification",
+        "merchant_upi_acceptance": null,
+        "merchant_card_acceptance": null,
+        "merchant_fee_terms": null,
+        "merchant_payout_eligibility": null,
+        "merchant_payout_currency": null
+      },
+      "evidence": {
+        "provider": [
+          "gcp-logging-locations"
+        ],
+        "product": [
+          "gcp-logging-locations"
+        ],
+        "data_residency": [
+          "gcp-logging-locations"
+        ]
+      },
+      "contradictions": []
     }
   ],
-  "notes": "Account-level rules are attached to individual products only where the source explicitly names their scope. No actual transaction, individual account eligibility or residency is inferred.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null.\nThird expansion: Product-level partial observations; unknown fields retained and no physical testing or transactions claimed.\nFourth expansion: Brevo India excludes SMS and phone, allows WhatsApp; separate product-channel eligibility requires further review. Workers products share one account minimum, not five independent charges.\nFifth expansion: Merchant acceptance and merchant payout fields are distinct from paying for SaaS; do not copy these into customer payment fields.\nSixth expansion: MongoDB Indian card conversion is not universal INR invoice pricing; RBI authorization threshold is distinct from the vendor's monthly mandate cap. Netlify's global Google Pay documentation does not establish India UPI.\nSeventh expansion: DigitalOcean provides official availability/location JSON links; no adapter executed yet. Product availability is not a data residency guarantee or proof of Indian payment acceptance.\nEighth expansion: AWS India cloud and Marketplace seller scopes must remain separate; foreign seller charges are separate invoices. Account-level observations are not additional individual compute products. GCP currency table and qualified-organization recurring UPI page differ in scope; retain both."
+  "notes": "Account-level rules are attached to individual products only where the source explicitly names their scope. No actual transaction, individual account eligibility or residency is inferred.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null.\nThird expansion: Product-level partial observations; unknown fields retained and no physical testing or transactions claimed.\nFourth expansion: Brevo India excludes SMS and phone, allows WhatsApp; separate product-channel eligibility requires further review. Workers products share one account minimum, not five independent charges.\nFifth expansion: Merchant acceptance and merchant payout fields are distinct from paying for SaaS; do not copy these into customer payment fields.\nSixth expansion: MongoDB Indian card conversion is not universal INR invoice pricing; RBI authorization threshold is distinct from the vendor's monthly mandate cap. Netlify's global Google Pay documentation does not establish India UPI.\nSeventh expansion: DigitalOcean provides official availability/location JSON links; no adapter executed yet. Product availability is not a data residency guarantee or proof of Indian payment acceptance.\nEighth expansion: AWS India cloud and Marketplace seller scopes must remain separate; foreign seller charges are separate invoices. Account-level observations are not additional individual compute products. GCP currency table and qualified-organization recurring UPI page differ in scope; retain both.\nNinth expansion: Firebase database, functions and bucket locations are distinct. No inference of Indian payment rails from Blaze linkage. Account-level Blaze observation is not a separate infrastructure product."
 }
