@@ -40,5 +40,11 @@
     "status": "under-review",
     "reason": "Supplementary DigitalOcean payment evidence, official documentation last verified 2026-07-30: Indian cards require international transaction enablement; virtual, electron and prepaid cards not accepted; default method charged automatically each billing cycle. Google Pay wallet option does not establish Indian UPI support. Existing India tax candidate remains separate; consolidate by product at admission, not a second provider. No payment tested.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://developers.cloudflare.com/billing/understand/sales-tax/",
+    "status": "under-review",
+    "reason": "Cloudflare India GST: vendor confirms GST registration from 2023-10-01 and requests customers update full billing address and GST ID. Billing profile instructions https://developers.cloudflare.com/billing/get-started/update-billing-info/. India payment method eligibility, currency and actual invoice not tested; do not infer UPI support.",
+    "checked_on": "2026-12-16"
   }
 ]
