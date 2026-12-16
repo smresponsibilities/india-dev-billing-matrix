@@ -22,5 +22,47 @@
     "status": "under-review",
     "reason": "DigitalOcean: India tax documentation specifies USD invoices; India-issued cards must enable international transactions per https://docs.digitalocean.com/platform/billing/manage-payment-methods/. Confirm product-level scope; no payment tested.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.cloud.google.com/billing/docs/resources/currency",
+    "status": "under-review",
+    "reason": "Google Cloud self-serve Cloud Billing: India INR, credit/debit cards; qualified organizations can use manual or recurring UPI (https://docs.cloud.google.com/billing/docs/resources/upi-payment-india). Google Cloud India Private Limited sales to Indian billing addresses subject to 18% GST (https://docs.cloud.google.com/billing/docs/resources/vat-overview). Mandatory identity verification for Indian addresses (https://docs.cloud.google.com/billing/docs/how-to/create-billing-account). Automatic card charges above INR 15000 may be declined; exact product-level scope and residency unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/cost-management-billing/understand/pay-bill",
+    "status": "under-review",
+    "reason": "Azure subscription billing: India Visa/Mastercard debit and credit cards; one-time payment route and RBI recurring restrictions described. Storage of card information for recurring charges restricted per https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/change-credit-card. Account agreement, entity, GST and product region need verification; no payment test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://razorpay.com/pricing/",
+    "status": "under-review",
+    "reason": "Razorpay Payment Gateway: merchant acceptance of UPI, debit/credit cards, net banking, wallets, EMI and pay-later documented. This is acceptance, not payment for developer SaaS. Onboarding, settlement, GST and product-specific conditions remain open.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://support.stripe.com/questions/moving-to-invite-only-in-india",
+    "status": "under-review",
+    "reason": "Stripe Payments: new Indian businesses need invitation; https://stripe.com/in/contact/sales states focus on international expansion. Merchant acceptance distinct from SaaS purchasing. Settlement currencies, actual acceptance and tax conditions unverified.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://developers.cloudflare.com/billing/understand/sales-tax/",
+    "status": "under-review",
+    "reason": "Cloudflare account billing: Cloudflare Inc. registered for Indian GST since October 2023. Product-specific payment methods, currency, invoicing and data residency not established by this tax page; hold product admission.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://help.openai.com/en/articles/8264644-setting-up-and-managing-prepaid-api-billing",
+    "status": "under-review",
+    "reason": "OpenAI API prepaid billing: purchased credits and automatic recharge documented; standard credit/debit cards only, prepaid cards excluded per https://help.openai.com/en/articles/7232916-why-was-my-credit-card-declined. India-specific INR, UPI, GST and regional eligibility still need primary evidence. Do not transfer ChatGPT subscription billing claims to API.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.godaddy.com/en-in/help/payment-methods-we-accept-for-purchases-8061",
+    "status": "under-review",
+    "reason": "GoDaddy India purchase documentation describes UPI. Domain registration versus renewals, exact account eligibility and currency not yet established; hold product admission.",
+    "checked_on": "2026-12-16"
   }
 ]
