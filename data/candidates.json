@@ -208,5 +208,23 @@
     "status": "under-review",
     "reason": "Fastly documentation confirms automatic credit card billing and invoice-specific one-time card payment link. Stripe payment gateway. Manual payment may help with recurring-payment problems but Indian card acceptance is not established. Currency, UPI, Indian GST and GSTIN invoice eligibility unverified; no transaction tested.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://cursor.com/start",
+    "status": "under-review",
+    "reason": "Cursor Start official India-only monthly plan: INR billing, UPI AutoPay or credit/debit card, no annual billing. Launch announcement https://cursor.com/changelog/cursor-start dated 2026-07-28 states INR 649/month tax-inclusive; other plans' INR estimates are not settlement evidence. Actual checkout, invoice entity, GSTIN eligibility and renewal success untested.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://helpx.adobe.com/in/x-productkb/policy-pricing/recurring-payments-india.html",
+    "status": "under-review",
+    "reason": "Adobe Creative Cloud direct Indian subscriptions: official e-mandate guidance updated 2025-03-12 documents bank authentication and renewal failures for India-issued cards. India offer terms https://www.adobe.com/in/offer-terms/cc-full-special-offer.html list INR GST-inclusive first-year and renewal rates, annual prepaid vs annual billed monthly, 12-month commitment. Verify checkout, entity, GSTIN and UPI independently; no transaction.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://support.claude.com/en/articles/8325618-paid-plan-billing-faqs",
+    "status": "under-review",
+    "reason": "Claude paid web subscriptions: official billing FAQ reviewed 2026-12-16 limits payment to credit/debit cards, distinguishes Apple/Google app-store billing. India supported https://www.anthropic.com/legal/supported-regions. Invoice rules https://support.claude.com/en/articles/16607638-understanding-your-pro-max-or-ultra-plan-invoices dated 2026-11-06 describe billing-address-based taxes, prospective tax ID updates and currency change via resubscription. India-specific settlement currency, mandate success, GSTIN and invoice issuer unverified; API separate. No purchase.",
+    "checked_on": "2026-12-16"
   }
 ]
