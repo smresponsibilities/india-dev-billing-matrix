@@ -9,3 +9,7 @@
 "neevcloud-network-storage","2026-12-16","under-review","NeevCloud","Network Storage","INR or USD","prepaid credits","GB per month","","","","","","",""
 "e2e-myaccount","2026-12-16","under-review","E2E Cloud","MyAccount","INR or USD","prepaid credits","","true","","","purchase invoice documented","","",""
 "e2e-tir","2026-12-16","under-review","E2E Cloud","TIR","INR or USD","prepaid or postpaid","","true","true","true","","","",""
+"vercel-pro","2026-12-16","under-review","Vercel","Pro","USD displayed prices","monthly","","","","","invoices and automatic card charge documented","","",""
+"railway-hosting","2026-12-16","under-review","Railway","Application hosting subscriptions","USD displayed prices","monthly subscription and resource usage","","false","","","","","",""
+"cloudflare-r2","2026-12-16","under-review","Cloudflare","R2 object storage","","","GB-month for standard storage","","","","","","","Documented guaranteed jurisdictions: EU, US, FedRAMP; no India-specific guarantee listed"
+"github-copilot-individual","2026-12-16","under-review","GitHub","Copilot individual subscriptions","","","monthly AI Credits allowance","","","","","","",""

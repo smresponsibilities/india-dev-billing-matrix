@@ -1,5 +1,6 @@
 # Research observations — 2026-12-16
 
 Account-level rules are attached to individual products only where the source explicitly names their scope. No actual transaction, individual account eligibility or residency is inferred.
+Second expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null.
 
-10 structured observations; 5 distinct source-register entries; 0 contradictory observations. All remain under review. The JSON is the evidence record; CSV is a flat convenience export and omits provenance and conflict details. Null is unknown, not false. This is a dated research batch, not a second published catalog. Existing candidates, entries, generator, approval workflow and maintenance workflow are unchanged. Validation runs through the existing unittest discovery in CI.
+14 structured observations; 14 source-register entries; 0 contradictory observations. 22 candidate URLs in the existing queue. All observations remain under review. JSON is the evidence record; CSV is a flat convenience export. Null means unknown. The research schema describes the dated observation dataset, not published entries. Existing unittest discovery checks record identity, evidence references, conflicts and CSV consistency. No automated promotion.

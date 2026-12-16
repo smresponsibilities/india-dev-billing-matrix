@@ -100,5 +100,35 @@
     "status": "under-review",
     "reason": "Hostinger India regional billing: UPI and cards, INR AutoPay mandate at checkout, existing account currency/brand cannot be changed. https://www.hostinger.com/in/payment-methods confirms regional payment options. Specific hosting/VPS/domain purchase and renewal behavior requires product-level evidence; no checkout test.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://vercel.com/docs/plans/pro-plan/billing",
+    "status": "under-review",
+    "reason": "Vercel Pro monthly subscription, automatic card charging and invoice history; prices displayed in USD at https://vercel.com/pricing. Indian card mandate support, UPI and GSTIN unverified.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.railway.com/pricing/faqs",
+    "status": "under-review",
+    "reason": "Railway subscription FAQ describes credit cards only for plan subscriptions; pricing and usage in https://docs.railway.com/pricing. Indian issuer acceptance untested. Do not infer other payment paths.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.hetzner.com/general/billing-and-account-management/billing-at-hetzner/payment-overview/",
+    "status": "under-review",
+    "reason": "General Hetzner invoice options include bank transfer, cards and PayPal depending on account. Exact product and Indian eligibility unresolved.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://developers.cloudflare.com/r2/reference/data-location/",
+    "status": "under-review",
+    "reason": "R2 documents geographic location hints and guaranteed jurisdictions (EU, US, FedRAMP); no India-specific jurisdiction listed. Pricing change announced for 2027 at https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/; not current price.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing",
+    "status": "under-review",
+    "reason": "Individual Copilot billing documentation gives monthly AI Credits. General India payment documentation https://docs.github.com/en/billing/how-tos/set-up-payment/india-one-time-payments is not proof of Copilot-specific mandate or actual transaction.",
+    "checked_on": "2026-12-16"
   }
 ]

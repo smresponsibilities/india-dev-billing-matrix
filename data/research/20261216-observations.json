@@ -48,6 +48,69 @@
       "observed_on": "2026-12-16",
       "scope": "TIR GSTIN and billing profile",
       "kind": "official"
+    },
+    {
+      "id": "vercel-pro-billing",
+      "url": "https://vercel.com/docs/plans/pro-plan/billing",
+      "scope": "Pro monthly payment and invoice rules",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "vercel-price",
+      "url": "https://vercel.com/pricing",
+      "scope": "USD displayed pricing and tax exclusions",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "railway-faq",
+      "url": "https://docs.railway.com/pricing/faqs",
+      "scope": "Plan subscription payment methods and resource billing",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "railway-price",
+      "url": "https://docs.railway.com/pricing",
+      "scope": "USD-denominated plans and usage allowance",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "hetzner-payment",
+      "url": "https://docs.hetzner.com/general/billing-and-account-management/billing-at-hetzner/payment-overview/",
+      "scope": "General invoice payment options; product/account scope unresolved",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "r2-location",
+      "url": "https://developers.cloudflare.com/r2/reference/data-location/",
+      "scope": "R2 geographic hints versus guaranteed jurisdictions",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "r2-price-change",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+      "scope": "Announced 2027 price change, not current price",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "copilot-billing",
+      "url": "https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing",
+      "scope": "Individual plan credits and billing",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "github-india-payments",
+      "url": "https://docs.github.com/en/billing/how-tos/set-up-payment/india-one-time-payments",
+      "scope": "GitHub general India payment routes; not independent Copilot checkout verification",
+      "observed_on": "2026-12-16",
+      "kind": "official"
     }
   ],
   "records": [
@@ -429,7 +492,146 @@
         ]
       },
       "contradictions": []
+    },
+    {
+      "id": "vercel-pro",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "Vercel",
+        "product": "Pro",
+        "currency": "USD displayed prices",
+        "billing_mode": "monthly",
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": "invoices and automatic card charge documented",
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": null
+      },
+      "evidence": {
+        "provider": [
+          "vercel-pro-billing"
+        ],
+        "product": [
+          "vercel-pro-billing"
+        ],
+        "currency": [
+          "vercel-price"
+        ],
+        "billing_mode": [
+          "vercel-pro-billing"
+        ],
+        "invoice": [
+          "vercel-pro-billing"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "railway-hosting",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "Railway",
+        "product": "Application hosting subscriptions",
+        "currency": "USD displayed prices",
+        "billing_mode": "monthly subscription and resource usage",
+        "metering": null,
+        "upi_manual": false,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": null
+      },
+      "evidence": {
+        "provider": [
+          "railway-faq"
+        ],
+        "product": [
+          "railway-faq"
+        ],
+        "currency": [
+          "railway-price"
+        ],
+        "billing_mode": [
+          "railway-faq"
+        ],
+        "upi_manual": [
+          "railway-faq"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "cloudflare-r2",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "Cloudflare",
+        "product": "R2 object storage",
+        "currency": null,
+        "billing_mode": null,
+        "metering": "GB-month for standard storage",
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": "Documented guaranteed jurisdictions: EU, US, FedRAMP; no India-specific guarantee listed"
+      },
+      "evidence": {
+        "provider": [
+          "r2-location"
+        ],
+        "product": [
+          "r2-location"
+        ],
+        "metering": [
+          "r2-price-change"
+        ],
+        "data_residency": [
+          "r2-location"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "github-copilot-individual",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "GitHub",
+        "product": "Copilot individual subscriptions",
+        "currency": null,
+        "billing_mode": null,
+        "metering": "monthly AI Credits allowance",
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": null
+      },
+      "evidence": {
+        "provider": [
+          "copilot-billing"
+        ],
+        "product": [
+          "copilot-billing"
+        ],
+        "metering": [
+          "copilot-billing"
+        ]
+      },
+      "contradictions": []
     }
   ],
-  "notes": "Account-level rules are attached to individual products only where the source explicitly names their scope. No actual transaction, individual account eligibility or residency is inferred."
+  "notes": "Account-level rules are attached to individual products only where the source explicitly names their scope. No actual transaction, individual account eligibility or residency is inferred.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null."
 }
