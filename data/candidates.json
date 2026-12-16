@@ -118,5 +118,17 @@
     "status": "under-review",
     "reason": "GoDaddy India official payment docs include UPI via CCAvenue. Tax collection in India documented https://www.godaddy.com/en-in/help/godaddy-taxes-outside-the-united-states-24726 and tax ID configuration https://www.godaddy.com/en-in/help/add-my-tax-id-40686. Actual checkout, recurring UPI, tax invoice eligibility and product-specific renewal behavior untested.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://virtualcloud.in/kb-gst-invoice-billing.html",
+    "status": "under-review",
+    "reason": "Official vendor billing guide reviewed 2026-12-16: INR, UPI, 18% GST, GSTIN before invoice generation, PDF invoices and wallet/account-credit renewal. Explicitly no saved card or UPI AutoPay mandates. Product-dependent refund and renewal terms; vendor claims not transaction-tested.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.bigrock.in/support.php?action=payment_options",
+    "status": "under-review",
+    "reason": "BigRock India official payment options document UPI and GST on local transactions; GSTIN invoice policy https://www.bigrock.in/help/article/GST-FAQs and invoice download https://www.bigrock.in/help/article/Download-or-Print-your-Invoices-or-Receipts-in-BigRock. Verify product-specific renewal methods, actual checkout and invoices; no transaction performed.",
+    "checked_on": "2026-12-16"
   }
 ]
