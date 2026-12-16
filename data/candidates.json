@@ -82,5 +82,11 @@
     "status": "under-review",
     "reason": "Official E2E Cloud billing docs: INR accounts use Razorpay cards, net banking, UPI and wallets; one infra credit equals INR 1 before GST; USD accounts use Stripe card gateway. FAQ https://docs.e2enetworks.com/myaccount/billing/faq/ also describes virtual account bank transfer. Postpaid invoice payment https://docs.e2enetworks.com/myaccount/billing/how-to/pay-an-invoice/. Actual transaction, recurring mandate and invoice validation pending.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.railway.com/pricing/faqs",
+    "status": "under-review",
+    "reason": "Railway official pricing FAQ documents future-invoice billing address/Tax ID fields, location-dependent tax collection, payment retries, invoice reissuance and no-card free plan. General payment/plan policy https://docs.railway.com/pricing/plans. No India-specific GST registration, UPI, INR billing or Indian card acceptance established; no transaction performed.",
+    "checked_on": "2026-12-16"
   }
 ]
