@@ -1,0 +1,435 @@
+{
+  "field_names": [
+    "provider",
+    "product",
+    "currency",
+    "billing_mode",
+    "metering",
+    "upi_manual",
+    "upi_autopay",
+    "gstin",
+    "invoice",
+    "billing_entity",
+    "indian_account_eligibility",
+    "data_residency"
+  ],
+  "sources": [
+    {
+      "id": "neev-pricing",
+      "url": "https://neevcloud.com/pricing",
+      "observed_on": "2026-12-16",
+      "scope": "Billing rules and named products, pricing table",
+      "kind": "official"
+    },
+    {
+      "id": "e2e-myaccount",
+      "url": "https://docs.e2enetworks.com/myaccount/billing/get-started/",
+      "observed_on": "2026-12-16",
+      "scope": "MyAccount credits, payments and invoices",
+      "kind": "official"
+    },
+    {
+      "id": "e2e-tir",
+      "url": "https://docs.e2enetworks.com/tir/tir-billing/get-started/",
+      "observed_on": "2026-12-16",
+      "scope": "TIR prepaid and postpaid payments",
+      "kind": "official"
+    },
+    {
+      "id": "e2e-tir-autopay",
+      "url": "https://docs.e2enetworks.com/tir/tir-billing/how-to/set-up-autopay/",
+      "observed_on": "2026-12-16",
+      "scope": "TIR automatic top-up mandates",
+      "kind": "official"
+    },
+    {
+      "id": "e2e-tir-gst",
+      "url": "https://docs.e2enetworks.com/tir/tir-billing/how-to/manage-your-billing-profile/",
+      "observed_on": "2026-12-16",
+      "scope": "TIR GSTIN and billing profile",
+      "kind": "official"
+    }
+  ],
+  "records": [
+    {
+      "id": "neevcloud-gpu-pods",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "NeevCloud",
+        "product": "GPU Pods",
+        "currency": "INR or USD",
+        "billing_mode": "prepaid credits",
+        "metering": "hour",
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": null
+      },
+      "evidence": {
+        "provider": [
+          "neev-pricing"
+        ],
+        "product": [
+          "neev-pricing"
+        ],
+        "currency": [
+          "neev-pricing"
+        ],
+        "billing_mode": [
+          "neev-pricing"
+        ],
+        "metering": [
+          "neev-pricing"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "neevcloud-gpu-vms",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "NeevCloud",
+        "product": "GPU VMs",
+        "currency": "INR or USD",
+        "billing_mode": "prepaid credits",
+        "metering": "hour",
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": null
+      },
+      "evidence": {
+        "provider": [
+          "neev-pricing"
+        ],
+        "product": [
+          "neev-pricing"
+        ],
+        "currency": [
+          "neev-pricing"
+        ],
+        "billing_mode": [
+          "neev-pricing"
+        ],
+        "metering": [
+          "neev-pricing"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "neevcloud-cpu-vms",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "NeevCloud",
+        "product": "CPU VMs",
+        "currency": "INR or USD",
+        "billing_mode": "prepaid credits",
+        "metering": "hour",
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": null
+      },
+      "evidence": {
+        "provider": [
+          "neev-pricing"
+        ],
+        "product": [
+          "neev-pricing"
+        ],
+        "currency": [
+          "neev-pricing"
+        ],
+        "billing_mode": [
+          "neev-pricing"
+        ],
+        "metering": [
+          "neev-pricing"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "neevcloud-dedicated-models",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "NeevCloud",
+        "product": "Dedicated Models",
+        "currency": "INR or USD",
+        "billing_mode": "prepaid credits",
+        "metering": "hour",
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": null
+      },
+      "evidence": {
+        "provider": [
+          "neev-pricing"
+        ],
+        "product": [
+          "neev-pricing"
+        ],
+        "currency": [
+          "neev-pricing"
+        ],
+        "billing_mode": [
+          "neev-pricing"
+        ],
+        "metering": [
+          "neev-pricing"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "neevcloud-sandboxes",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "NeevCloud",
+        "product": "Sandboxes",
+        "currency": "INR or USD",
+        "billing_mode": "prepaid credits",
+        "metering": "second",
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": null
+      },
+      "evidence": {
+        "provider": [
+          "neev-pricing"
+        ],
+        "product": [
+          "neev-pricing"
+        ],
+        "currency": [
+          "neev-pricing"
+        ],
+        "billing_mode": [
+          "neev-pricing"
+        ],
+        "metering": [
+          "neev-pricing"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "neevcloud-agents",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "NeevCloud",
+        "product": "Agents",
+        "currency": "INR or USD",
+        "billing_mode": "prepaid credits",
+        "metering": "second",
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": null
+      },
+      "evidence": {
+        "provider": [
+          "neev-pricing"
+        ],
+        "product": [
+          "neev-pricing"
+        ],
+        "currency": [
+          "neev-pricing"
+        ],
+        "billing_mode": [
+          "neev-pricing"
+        ],
+        "metering": [
+          "neev-pricing"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "neevcloud-model-apis",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "NeevCloud",
+        "product": "Model APIs",
+        "currency": "INR or USD",
+        "billing_mode": "prepaid credits",
+        "metering": "million tokens",
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": null
+      },
+      "evidence": {
+        "provider": [
+          "neev-pricing"
+        ],
+        "product": [
+          "neev-pricing"
+        ],
+        "currency": [
+          "neev-pricing"
+        ],
+        "billing_mode": [
+          "neev-pricing"
+        ],
+        "metering": [
+          "neev-pricing"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "neevcloud-network-storage",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "NeevCloud",
+        "product": "Network Storage",
+        "currency": "INR or USD",
+        "billing_mode": "prepaid credits",
+        "metering": "GB per month",
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": null
+      },
+      "evidence": {
+        "provider": [
+          "neev-pricing"
+        ],
+        "product": [
+          "neev-pricing"
+        ],
+        "currency": [
+          "neev-pricing"
+        ],
+        "billing_mode": [
+          "neev-pricing"
+        ],
+        "metering": [
+          "neev-pricing"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "e2e-myaccount",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "E2E Cloud",
+        "product": "MyAccount",
+        "currency": "INR or USD",
+        "billing_mode": "prepaid credits",
+        "metering": null,
+        "upi_manual": true,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": "purchase invoice documented",
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": null
+      },
+      "evidence": {
+        "provider": [
+          "e2e-myaccount"
+        ],
+        "product": [
+          "e2e-myaccount"
+        ],
+        "currency": [
+          "e2e-myaccount"
+        ],
+        "billing_mode": [
+          "e2e-myaccount"
+        ],
+        "upi_manual": [
+          "e2e-myaccount"
+        ],
+        "invoice": [
+          "e2e-myaccount"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "e2e-tir",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "E2E Cloud",
+        "product": "TIR",
+        "currency": "INR or USD",
+        "billing_mode": "prepaid or postpaid",
+        "metering": null,
+        "upi_manual": true,
+        "upi_autopay": true,
+        "gstin": true,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": null
+      },
+      "evidence": {
+        "provider": [
+          "e2e-tir"
+        ],
+        "product": [
+          "e2e-tir"
+        ],
+        "currency": [
+          "e2e-tir-autopay"
+        ],
+        "billing_mode": [
+          "e2e-tir"
+        ],
+        "upi_manual": [
+          "e2e-tir"
+        ],
+        "upi_autopay": [
+          "e2e-tir-autopay"
+        ],
+        "gstin": [
+          "e2e-tir-gst"
+        ]
+      },
+      "contradictions": []
+    }
+  ],
+  "notes": "Account-level rules are attached to individual products only where the source explicitly names their scope. No actual transaction, individual account eligibility or residency is inferred."
+}
