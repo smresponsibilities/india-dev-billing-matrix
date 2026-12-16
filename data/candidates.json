@@ -334,5 +334,23 @@
     "status": "under-review",
     "reason": "BLR1 explicitly identified for individual products and plans; linked availability and location JSON suitable for deterministic adapter. Unknown fields remain under review.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.aws.amazon.com/accounts/latest/reference/managing-accounts-india.html",
+    "status": "under-review",
+    "reason": "Indian contact and billing address account entity and INR invoicing. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.cloud.google.com/billing/docs/resources/upi-payment-india",
+    "status": "under-review",
+    "reason": "Qualified Indian organizations can use manual and recurring UPI. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.cloud.google.com/billing/docs/resources/vat-overview",
+    "status": "under-review",
+    "reason": "GST treatment varies by contracting entity and GSTIN. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
   }
 ]

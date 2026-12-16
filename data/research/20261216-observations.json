@@ -354,6 +354,55 @@
       "scope": "BLR1 explicitly identified for individual products and plans; linked availability and location JSON suitable for deterministic adapter",
       "observed_on": "2026-12-16",
       "kind": "official"
+    },
+    {
+      "id": "aws-india-payments",
+      "url": "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/edit-aispl-payment-method.html",
+      "scope": "AWS India seller-of-record card, UPI and recurring payment documentation",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "aws-india-account",
+      "url": "https://docs.aws.amazon.com/accounts/latest/reference/managing-accounts-india.html",
+      "scope": "Indian contact and billing address account entity and INR invoicing",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "aws-marketplace-india",
+      "url": "https://docs.aws.amazon.com/marketplace/latest/buyerguide/india-buyer-faq.html",
+      "scope": "India-based seller purchases versus foreign sellers; INR, GST invoices, cards and UPI exclusion",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "gcp-billing-currency",
+      "url": "https://docs.cloud.google.com/billing/docs/resources/currency",
+      "scope": "India self-serve currency table and card payment options",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "gcp-india-upi",
+      "url": "https://docs.cloud.google.com/billing/docs/resources/upi-payment-india",
+      "scope": "Qualified Indian organizations can use manual and recurring UPI",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "gcp-india-tax",
+      "url": "https://docs.cloud.google.com/billing/docs/resources/vat-overview",
+      "scope": "GST treatment varies by contracting entity and GSTIN",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "do-india-tax",
+      "url": "https://docs.digitalocean.com/platform/billing/taxes/ind/",
+      "scope": "USD-only invoices; GSTIN and reverse charge mechanism",
+      "observed_on": "2026-12-16",
+      "kind": "official"
     }
   ],
   "records": [
@@ -2805,7 +2854,289 @@
         ]
       },
       "contradictions": []
+    },
+    {
+      "id": "aws-india-cloud-billing",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "AWS",
+        "product": "AWS India cloud billing account",
+        "currency": "INR invoice",
+        "billing_mode": "Automatic card payments up to INR 15000 per bill; larger bills paid manually; UPI AutoPay also documented",
+        "metering": null,
+        "upi_manual": true,
+        "upi_autopay": true,
+        "gstin": null,
+        "invoice": "INR invoice for AWS India seller of record",
+        "billing_entity": "Amazon Web Services India Private Limited",
+        "indian_account_eligibility": "New accounts with India contact and billing address; existing account migration may differ",
+        "data_residency": null,
+        "merchant_upi_acceptance": null,
+        "merchant_card_acceptance": null,
+        "merchant_fee_terms": null,
+        "merchant_payout_eligibility": null,
+        "merchant_payout_currency": null
+      },
+      "evidence": {
+        "provider": [
+          "aws-india-account"
+        ],
+        "product": [
+          "aws-india-account"
+        ],
+        "currency": [
+          "aws-india-account"
+        ],
+        "billing_entity": [
+          "aws-india-account"
+        ],
+        "indian_account_eligibility": [
+          "aws-india-account"
+        ],
+        "upi_manual": [
+          "aws-india-payments"
+        ],
+        "upi_autopay": [
+          "aws-india-payments"
+        ],
+        "billing_mode": [
+          "aws-india-payments"
+        ],
+        "invoice": [
+          "aws-india-account"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "aws-marketplace-india-sellers",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "AWS",
+        "product": "AWS Marketplace purchases from India-based sellers",
+        "currency": "INR",
+        "billing_mode": null,
+        "metering": null,
+        "upi_manual": false,
+        "upi_autopay": null,
+        "gstin": true,
+        "invoice": "Commercial statement and separate seller tax invoices; 18% GST; verified tax details support IRN and QR code",
+        "billing_entity": "Amazon Web Services India Private Limited facilitates purchases; underlying seller is seller of record",
+        "indian_account_eligibility": "India-based buyers can purchase Indian-seller offers with eligible tokenized cards or wire transfer",
+        "data_residency": null,
+        "merchant_upi_acceptance": null,
+        "merchant_card_acceptance": null,
+        "merchant_fee_terms": null,
+        "merchant_payout_eligibility": null,
+        "merchant_payout_currency": null
+      },
+      "evidence": {
+        "provider": [
+          "aws-marketplace-india"
+        ],
+        "product": [
+          "aws-marketplace-india"
+        ],
+        "currency": [
+          "aws-marketplace-india"
+        ],
+        "billing_entity": [
+          "aws-marketplace-india"
+        ],
+        "upi_manual": [
+          "aws-marketplace-india"
+        ],
+        "gstin": [
+          "aws-marketplace-india"
+        ],
+        "invoice": [
+          "aws-marketplace-india"
+        ],
+        "indian_account_eligibility": [
+          "aws-marketplace-india"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "aws-marketplace-nonindia-sellers",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "AWS",
+        "product": "AWS Marketplace purchases from non-India sellers",
+        "currency": "USD as documented for non-India sellers or Amazon-affiliated entities",
+        "billing_mode": null,
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": "Separate invoice from India-seller purchases",
+        "billing_entity": "AWS Inc. based on account location",
+        "indian_account_eligibility": null,
+        "data_residency": null,
+        "merchant_upi_acceptance": null,
+        "merchant_card_acceptance": null,
+        "merchant_fee_terms": null,
+        "merchant_payout_eligibility": null,
+        "merchant_payout_currency": null
+      },
+      "evidence": {
+        "provider": [
+          "aws-marketplace-india"
+        ],
+        "product": [
+          "aws-marketplace-india"
+        ],
+        "currency": [
+          "aws-marketplace-india"
+        ],
+        "billing_entity": [
+          "aws-marketplace-india"
+        ],
+        "invoice": [
+          "aws-marketplace-india"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "github-india-billing-account",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "GitHub",
+        "product": "GitHub subscription and service billing (India)",
+        "currency": null,
+        "billing_mode": "Eligible credit card recurring mandate or one-time payment fallback if automatic billing fails",
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": "Documentation explicitly covers Indian customers affected by RBI recurring payment rules",
+        "data_residency": null,
+        "merchant_upi_acceptance": null,
+        "merchant_card_acceptance": null,
+        "merchant_fee_terms": null,
+        "merchant_payout_eligibility": null,
+        "merchant_payout_currency": null
+      },
+      "evidence": {
+        "provider": [
+          "github-india-payments"
+        ],
+        "product": [
+          "github-india-payments"
+        ],
+        "billing_mode": [
+          "github-india-payments"
+        ],
+        "indian_account_eligibility": [
+          "github-india-payments"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "gcp-india-self-serve",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "Google Cloud",
+        "product": "Self-serve Cloud Billing account",
+        "currency": "INR",
+        "billing_mode": "Recurring card charges may be declined under RBI rules; qualified organizations can set UPI as primary payment method",
+        "metering": null,
+        "upi_manual": true,
+        "upi_autopay": true,
+        "gstin": null,
+        "invoice": "Google Cloud India sales to Indian billing addresses subject to 18% GST; other contracting entities differ",
+        "billing_entity": null,
+        "indian_account_eligibility": "UPI recurring payments restricted to qualified organizations; general currency table lists manual UPI",
+        "data_residency": null,
+        "merchant_upi_acceptance": null,
+        "merchant_card_acceptance": null,
+        "merchant_fee_terms": null,
+        "merchant_payout_eligibility": null,
+        "merchant_payout_currency": null
+      },
+      "evidence": {
+        "provider": [
+          "gcp-billing-currency"
+        ],
+        "product": [
+          "gcp-billing-currency"
+        ],
+        "currency": [
+          "gcp-billing-currency"
+        ],
+        "upi_manual": [
+          "gcp-billing-currency",
+          "gcp-india-upi"
+        ],
+        "upi_autopay": [
+          "gcp-india-upi"
+        ],
+        "indian_account_eligibility": [
+          "gcp-billing-currency",
+          "gcp-india-upi"
+        ],
+        "billing_mode": [
+          "gcp-billing-currency",
+          "gcp-india-upi"
+        ],
+        "invoice": [
+          "gcp-india-tax"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "digitalocean-india-account-billing",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "DigitalOcean",
+        "product": "India account billing and tax",
+        "currency": "USD only",
+        "billing_mode": null,
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": true,
+        "invoice": "USD invoice; valid Indian business GSTIN removes charged GST but reverse charge mechanism applies",
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": null,
+        "merchant_upi_acceptance": null,
+        "merchant_card_acceptance": null,
+        "merchant_fee_terms": null,
+        "merchant_payout_eligibility": null,
+        "merchant_payout_currency": null
+      },
+      "evidence": {
+        "provider": [
+          "do-india-tax"
+        ],
+        "product": [
+          "do-india-tax"
+        ],
+        "currency": [
+          "do-india-tax"
+        ],
+        "gstin": [
+          "do-india-tax"
+        ],
+        "invoice": [
+          "do-india-tax"
+        ]
+      },
+      "contradictions": []
     }
   ],
-  "notes": "Account-level rules are attached to individual products only where the source explicitly names their scope. No actual transaction, individual account eligibility or residency is inferred.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null.\nThird expansion: Product-level partial observations; unknown fields retained and no physical testing or transactions claimed.\nFourth expansion: Brevo India excludes SMS and phone, allows WhatsApp; separate product-channel eligibility requires further review. Workers products share one account minimum, not five independent charges.\nFifth expansion: Merchant acceptance and merchant payout fields are distinct from paying for SaaS; do not copy these into customer payment fields.\nSixth expansion: MongoDB Indian card conversion is not universal INR invoice pricing; RBI authorization threshold is distinct from the vendor's monthly mandate cap. Netlify's global Google Pay documentation does not establish India UPI.\nSeventh expansion: DigitalOcean provides official availability/location JSON links; no adapter executed yet. Product availability is not a data residency guarantee or proof of Indian payment acceptance."
+  "notes": "Account-level rules are attached to individual products only where the source explicitly names their scope. No actual transaction, individual account eligibility or residency is inferred.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null.\nThird expansion: Product-level partial observations; unknown fields retained and no physical testing or transactions claimed.\nFourth expansion: Brevo India excludes SMS and phone, allows WhatsApp; separate product-channel eligibility requires further review. Workers products share one account minimum, not five independent charges.\nFifth expansion: Merchant acceptance and merchant payout fields are distinct from paying for SaaS; do not copy these into customer payment fields.\nSixth expansion: MongoDB Indian card conversion is not universal INR invoice pricing; RBI authorization threshold is distinct from the vendor's monthly mandate cap. Netlify's global Google Pay documentation does not establish India UPI.\nSeventh expansion: DigitalOcean provides official availability/location JSON links; no adapter executed yet. Product availability is not a data residency guarantee or proof of Indian payment acceptance.\nEighth expansion: AWS India cloud and Marketplace seller scopes must remain separate; foreign seller charges are separate invoices. Account-level observations are not additional individual compute products. GCP currency table and qualified-organization recurring UPI page differ in scope; retain both."
 }

@@ -7,5 +7,6 @@ Fourth expansion: Brevo India excludes SMS and phone, allows WhatsApp; separate 
 Fifth expansion: Merchant acceptance and merchant payout fields are distinct from paying for SaaS; do not copy these into customer payment fields.
 Sixth expansion: MongoDB Indian card conversion is not universal INR invoice pricing; RBI authorization threshold is distinct from the vendor's monthly mandate cap. Netlify's global Google Pay documentation does not establish India UPI.
 Seventh expansion: DigitalOcean provides official availability/location JSON links; no adapter executed yet. Product availability is not a data residency guarantee or proof of Indian payment acceptance.
+Eighth expansion: AWS India cloud and Marketplace seller scopes must remain separate; foreign seller charges are separate invoices. Account-level observations are not additional individual compute products. GCP currency table and qualified-organization recurring UPI page differ in scope; retain both.
 
-63 structured observations; 48 source-register entries; 0 structured contradictions; 56 candidate URLs. All under review. CSV is a flat convenience export; JSON retains provenance and contradictions. No automated admission.
+69 structured observations; 55 source-register entries; 0 structured contradictions; 59 candidate URLs. All under review. CSV is a flat convenience export; JSON retains provenance and contradictions. No automated admission.
