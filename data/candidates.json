@@ -76,5 +76,11 @@
     "status": "under-review",
     "reason": "Official Vercel tax docs last updated 2026-09-19: displayed prices USD excluding taxes; international VAT/GST collection rollout from 2026-04-01 where required, jurisdiction registration and billing-address dependent. Pro card automatic payment docs https://vercel.com/docs/plans/pro-plan/billing. India-specific registration, GST rate, GSTIN handling and recurring card/UPI success not established; no transaction tested.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.e2enetworks.com/myaccount/billing/get-started/",
+    "status": "under-review",
+    "reason": "Official E2E Cloud billing docs: INR accounts use Razorpay cards, net banking, UPI and wallets; one infra credit equals INR 1 before GST; USD accounts use Stripe card gateway. FAQ https://docs.e2enetworks.com/myaccount/billing/faq/ also describes virtual account bank transfer. Postpaid invoice payment https://docs.e2enetworks.com/myaccount/billing/how-to/pay-an-invoice/. Actual transaction, recurring mandate and invoice validation pending.",
+    "checked_on": "2026-12-16"
   }
 ]
