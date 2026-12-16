@@ -88,5 +88,17 @@
     "status": "under-review",
     "reason": "Railway official pricing FAQ documents future-invoice billing address/Tax ID fields, location-dependent tax collection, payment retries, invoice reissuance and no-card free plan. General payment/plan policy https://docs.railway.com/pricing/plans. No India-specific GST registration, UPI, INR billing or Indian card acceptance established; no transaction performed.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://cloudnx.in/vps-india-upi-gst",
+    "status": "under-review",
+    "reason": "Official CloudNx vendor page reviewed 2026-12-16 documents Mumbai region, INR prepaid wallet, UPI/card/netbanking minimum INR 100 plus 18% GST, usage billed per minute, PDF tax invoice and GSTIN field. Optional automatic top-ups not established as UPI mandates. Dedicated IPv4 add-on versus shared IPv4 access documented. Vendor claims only; verify company, actual checkout, invoice and availability.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://deployshed.com/docs/billing",
+    "status": "under-review",
+    "reason": "Official deployshed billing docs reviewed 2026-12-16: INR Hobby 400/month and Pro 1499/month, UPI AutoPay/card mandates through Razorpay, maximum INR 15000 per debit, usage charge trigger INR 1500, GST 18% where applicable, GSTIN and invoice support. Free app compute runs on user-provided laptop except static sites. Vendor claims; company identity, actual checkout and invoice not tested.",
+    "checked_on": "2026-12-16"
   }
 ]
