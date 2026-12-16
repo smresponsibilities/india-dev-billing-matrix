@@ -154,5 +154,23 @@
     "status": "under-review",
     "reason": "OpenAI official multi-currency billing page retrieved 2026-12-16 lists INR for India and UPI for ChatGPT Go/Plus web subscriptions. Do not extrapolate to API, app-store billing or other plans. Currency migration may require resubscription after current period. GSTIN, invoicing entity and actual checkout untested.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.mongodb.com/docs/atlas/billing/international-usage/",
+    "status": "under-review",
+    "reason": "MongoDB Atlas official India payment documentation reviewed 2026-12-16: India-issued credit cards charged in INR despite USD UI; conversion at PROCESSING status; monthly USD 1400 mandate is a ceiling, not charge; payments above INR 15000 may require authorization. GST ID field documented; exact India tax treatment, invoice entity, UPI and actual payment unverified.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.jetbrains.com/legal/docs/store/terms/",
+    "status": "under-review",
+    "reason": "JetBrains direct software purchases: current official terms identify JetBrains Distributions s.r.o. (Czech Republic) as contracting entity for India; invoice issuer may depend on channel and tax intermediary. General tax FAQ https://sales.jetbrains.com/hc/en-gb/articles/115001924184-Value-added-tax-VAT-and-goods-and-services-Tax-GST discusses USD settlement in applicable regions, not sufficient alone to certify India checkout currency. Verify product-specific pricing, GSTIN, card mandates, UPI and actual invoice.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://help.openai.com/en/articles/8156167-invoice-dates-for-chatgpt-and-api-billing",
+    "status": "under-review",
+    "reason": "OpenAI API Platform (distinct from ChatGPT web subscriptions): official https://help.openai.com/en/articles/10421635-multicurrency-billing states API credit purchases USD-only; API billing article distinguishes prepaid credits, automatic card charges and Enterprise invoicing. India-specific card mandate eligibility, GSTIN, contracting entity and UPI not established; no purchase tested.",
+    "checked_on": "2026-12-16"
   }
 ]
