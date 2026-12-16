@@ -64,5 +64,11 @@
     "status": "under-review",
     "reason": "Hetzner payment docs updated 2026-11-10: card (Visa, Mastercard, AMEX, UnionPay; automatic except UnionPay), manual bank transfer and PayPal; methods vary by country and account, SEPA EUR only. VAT docs https://docs.hetzner.com/general/billing-and-account-management/billing-at-hetzner/value-added-tax/ list other non-EU countries without vendor VAT, India not separately listed; does not establish Indian GST obligations. Indian account payment eligibility, INR currency, recurring card success and invoices untested.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.frappe.io/cloud/billing/bill-payments",
+    "status": "under-review",
+    "reason": "Frappe Cloud official docs: India-only UPI Autopay monthly mandate, INR 1 authorization charge, INR 100000 maximum mandate, invoices exceeding mandate not auto-debited; GST applies to Indian customers. Manual alternatives and account-specific currency/actual invoice require further verification. No transaction performed.",
+    "checked_on": "2026-12-16"
   }
 ]
