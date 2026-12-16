@@ -286,5 +286,47 @@
     "status": "under-review",
     "reason": "Bank payout currency conversion. See structured source register; unresolved fields remain unknown.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.mongodb.com/docs/atlas/billing/international-usage/",
+    "status": "under-review",
+    "reason": "Indian card settlement, tax ID, recurring mandate and payment authorization. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.mongodb.com/docs/atlas/billing/",
+    "status": "under-review",
+    "reason": "Atlas console payment methods, India Google Pay exclusion. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.mongodb.com/docs/atlas/reference/amazon-aws/",
+    "status": "under-review",
+    "reason": "Atlas AWS Mumbai region. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.mongodb.com/docs/atlas/data-federation/adf-overview/regions/",
+    "status": "under-review",
+    "reason": "Data Federation Mumbai region. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.netlify.com/manage/billing/billing-for-credit-based-plans/billing-faq-for-credit-based-plans/",
+    "status": "under-review",
+    "reason": "Credit-based team billing, payment methods, optional auto recharge and limits. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.netlify.com/manage/billing/billing-for-credit-based-plans/credit-based-pricing-plans/",
+    "status": "under-review",
+    "reason": "Credit-based Free, Personal and Pro scope. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.netlify.com/manage/billing/billing-for-credit-based-plans/buy-credit-packs/",
+    "status": "under-review",
+    "reason": "Optional USD credit-pack purchase by Personal and Pro team owners. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
   }
 ]

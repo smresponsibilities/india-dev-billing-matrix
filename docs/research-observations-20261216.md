@@ -5,5 +5,6 @@ Second expansion: product-specific claims, distinct tariff offers, and exact mod
 Third expansion: Product-level partial observations; unknown fields retained and no physical testing or transactions claimed.
 Fourth expansion: Brevo India excludes SMS and phone, allows WhatsApp; separate product-channel eligibility requires further review. Workers products share one account minimum, not five independent charges.
 Fifth expansion: Merchant acceptance and merchant payout fields are distinct from paying for SaaS; do not copy these into customer payment fields.
+Sixth expansion: MongoDB Indian card conversion is not universal INR invoice pricing; RBI authorization threshold is distinct from the vendor's monthly mandate cap. Netlify's global Google Pay documentation does not establish India UPI.
 
-43 structured observations; 40 source-register entries; 0 structured contradictions; 48 candidate URLs. All under review. CSV is a flat convenience export; JSON retains provenance and contradictions. No automated admission.
+49 structured observations; 47 source-register entries; 0 structured contradictions; 55 candidate URLs. All under review. CSV is a flat convenience export; JSON retains provenance and contradictions. No automated admission.

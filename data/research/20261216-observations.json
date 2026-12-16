@@ -298,6 +298,55 @@
       "scope": "Bank payout currency conversion",
       "observed_on": "2026-12-16",
       "kind": "official"
+    },
+    {
+      "id": "mongodb-india",
+      "url": "https://www.mongodb.com/docs/atlas/billing/international-usage/",
+      "scope": "Indian card settlement, tax ID, recurring mandate and payment authorization",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "mongodb-atlas-payments",
+      "url": "https://www.mongodb.com/docs/atlas/billing/",
+      "scope": "Atlas console payment methods, India Google Pay exclusion",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "mongodb-aws-regions",
+      "url": "https://www.mongodb.com/docs/atlas/reference/amazon-aws/",
+      "scope": "Atlas AWS Mumbai region",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "mongodb-federation-regions",
+      "url": "https://www.mongodb.com/docs/atlas/data-federation/adf-overview/regions/",
+      "scope": "Data Federation Mumbai region",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "netlify-credit-faq",
+      "url": "https://docs.netlify.com/manage/billing/billing-for-credit-based-plans/billing-faq-for-credit-based-plans/",
+      "scope": "Credit-based team billing, payment methods, optional auto recharge and limits",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "netlify-credit-plans",
+      "url": "https://docs.netlify.com/manage/billing/billing-for-credit-based-plans/credit-based-pricing-plans/",
+      "scope": "Credit-based Free, Personal and Pro scope",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "netlify-credit-packs",
+      "url": "https://docs.netlify.com/manage/billing/billing-for-credit-based-plans/buy-credit-packs/",
+      "scope": "Optional USD credit-pack purchase by Personal and Pro team owners",
+      "observed_on": "2026-12-16",
+      "kind": "official"
     }
   ],
   "records": [
@@ -2005,7 +2054,247 @@
         ]
       },
       "contradictions": []
+    },
+    {
+      "id": "mongodb-atlas-billing",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "MongoDB",
+        "product": "Atlas organization billing",
+        "currency": "Indian-issued credit cards charged in INR; UI typically USD",
+        "billing_mode": "Recurring usage charges; USD 1400 monthly mandate documented; over INR 15000 requires customer authorization",
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": true,
+        "invoice": "Tax ID can be entered in billing profile; invoice address determines tax region",
+        "billing_entity": null,
+        "indian_account_eligibility": "Indian-issued credit cards explicitly supported subject to mandate and authorization; Google Pay unavailable in India",
+        "data_residency": null,
+        "merchant_upi_acceptance": null,
+        "merchant_card_acceptance": null,
+        "merchant_fee_terms": null,
+        "merchant_payout_eligibility": null,
+        "merchant_payout_currency": null
+      },
+      "evidence": {
+        "provider": [
+          "mongodb-india"
+        ],
+        "product": [
+          "mongodb-india"
+        ],
+        "currency": [
+          "mongodb-india"
+        ],
+        "billing_mode": [
+          "mongodb-india"
+        ],
+        "gstin": [
+          "mongodb-india"
+        ],
+        "invoice": [
+          "mongodb-india"
+        ],
+        "indian_account_eligibility": [
+          "mongodb-india",
+          "mongodb-atlas-payments"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "mongodb-atlas-database",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "MongoDB",
+        "product": "Atlas database on AWS",
+        "currency": null,
+        "billing_mode": null,
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": "Mumbai region listed; backup and control-plane residency not established",
+        "merchant_upi_acceptance": null,
+        "merchant_card_acceptance": null,
+        "merchant_fee_terms": null,
+        "merchant_payout_eligibility": null,
+        "merchant_payout_currency": null
+      },
+      "evidence": {
+        "provider": [
+          "mongodb-aws-regions"
+        ],
+        "product": [
+          "mongodb-aws-regions"
+        ],
+        "data_residency": [
+          "mongodb-aws-regions"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "mongodb-atlas-data-federation",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "MongoDB",
+        "product": "Atlas Data Federation",
+        "currency": null,
+        "billing_mode": null,
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": "AWS Mumbai region listed; source data and output locations separately configured",
+        "merchant_upi_acceptance": null,
+        "merchant_card_acceptance": null,
+        "merchant_fee_terms": null,
+        "merchant_payout_eligibility": null,
+        "merchant_payout_currency": null
+      },
+      "evidence": {
+        "provider": [
+          "mongodb-federation-regions"
+        ],
+        "product": [
+          "mongodb-federation-regions"
+        ],
+        "data_residency": [
+          "mongodb-federation-regions"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "netlify-credit-personal",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "Netlify",
+        "product": "Credit-based Personal",
+        "currency": null,
+        "billing_mode": "Monthly credit plan; optional auto recharge off by default; saved payment method required",
+        "metering": "Shared monthly credits; additional credit packs purchasable",
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": null,
+        "merchant_upi_acceptance": null,
+        "merchant_card_acceptance": null,
+        "merchant_fee_terms": null,
+        "merchant_payout_eligibility": null,
+        "merchant_payout_currency": null
+      },
+      "evidence": {
+        "provider": [
+          "netlify-credit-plans"
+        ],
+        "product": [
+          "netlify-credit-plans"
+        ],
+        "billing_mode": [
+          "netlify-credit-faq"
+        ],
+        "metering": [
+          "netlify-credit-plans",
+          "netlify-credit-packs"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "netlify-credit-pro",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "Netlify",
+        "product": "Credit-based Pro",
+        "currency": null,
+        "billing_mode": "Monthly credit plan; optional auto recharge off by default; saved payment method required",
+        "metering": "Shared monthly credits; additional credit packs purchasable",
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": null,
+        "merchant_upi_acceptance": null,
+        "merchant_card_acceptance": null,
+        "merchant_fee_terms": null,
+        "merchant_payout_eligibility": null,
+        "merchant_payout_currency": null
+      },
+      "evidence": {
+        "provider": [
+          "netlify-credit-plans"
+        ],
+        "product": [
+          "netlify-credit-plans"
+        ],
+        "billing_mode": [
+          "netlify-credit-faq"
+        ],
+        "metering": [
+          "netlify-credit-plans",
+          "netlify-credit-packs"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "netlify-credit-free",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "Netlify",
+        "product": "Credit-based Free",
+        "currency": null,
+        "billing_mode": "No paid credit packs; projects pause if monthly limits exceeded",
+        "metering": "Shared monthly credit allowance",
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": null,
+        "merchant_upi_acceptance": null,
+        "merchant_card_acceptance": null,
+        "merchant_fee_terms": null,
+        "merchant_payout_eligibility": null,
+        "merchant_payout_currency": null
+      },
+      "evidence": {
+        "provider": [
+          "netlify-credit-faq"
+        ],
+        "product": [
+          "netlify-credit-faq"
+        ],
+        "billing_mode": [
+          "netlify-credit-faq"
+        ],
+        "metering": [
+          "netlify-credit-faq"
+        ]
+      },
+      "contradictions": []
     }
   ],
-  "notes": "Account-level rules are attached to individual products only where the source explicitly names their scope. No actual transaction, individual account eligibility or residency is inferred.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null.\nThird expansion: Product-level partial observations; unknown fields retained and no physical testing or transactions claimed.\nFourth expansion: Brevo India excludes SMS and phone, allows WhatsApp; separate product-channel eligibility requires further review. Workers products share one account minimum, not five independent charges.\nFifth expansion: Merchant acceptance and merchant payout fields are distinct from paying for SaaS; do not copy these into customer payment fields."
+  "notes": "Account-level rules are attached to individual products only where the source explicitly names their scope. No actual transaction, individual account eligibility or residency is inferred.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null.\nThird expansion: Product-level partial observations; unknown fields retained and no physical testing or transactions claimed.\nFourth expansion: Brevo India excludes SMS and phone, allows WhatsApp; separate product-channel eligibility requires further review. Workers products share one account minimum, not five independent charges.\nFifth expansion: Merchant acceptance and merchant payout fields are distinct from paying for SaaS; do not copy these into customer payment fields.\nSixth expansion: MongoDB Indian card conversion is not universal INR invoice pricing; RBI authorization threshold is distinct from the vendor's monthly mandate cap. Netlify's global Google Pay documentation does not establish India UPI."
 }
