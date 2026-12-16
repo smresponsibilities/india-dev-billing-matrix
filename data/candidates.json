@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "url": "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/edit-aispl-payment-method.html",
+    "status": "under-review",
+    "reason": "AWS India cloud billing: eligible cards, net banking and UPI documented; account entity and INR invoice scope in https://docs.aws.amazon.com/accounts/latest/reference/managing-accounts-india.html. Distinguish from Marketplace; no transaction tested.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.aws.amazon.com/marketplace/latest/buyerguide/india-buyer-faq.html",
+    "status": "under-review",
+    "reason": "AWS Marketplace: Indian sellers billed in INR by AWS India; foreign sellers may be USD. Net banking/UPI not currently supported for the documented Indian seller purchases. Separate from AWS cloud billing.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.github.com/en/billing/how-tos/set-up-payment/india-one-time-payments",
+    "status": "under-review",
+    "reason": "GitHub subscriptions and services: eligible card mandates and one-time payment route documented for affected Indian customers; product-level entity, currency and data residency remain unverified.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.digitalocean.com/platform/billing/taxes/ind/",
+    "status": "under-review",
+    "reason": "DigitalOcean: India tax documentation specifies USD invoices; India-issued cards must enable international transactions per https://docs.digitalocean.com/platform/billing/manage-payment-methods/. Confirm product-level scope; no payment tested.",
+    "checked_on": "2026-12-16"
+  }
+]
