@@ -70,5 +70,11 @@
     "status": "under-review",
     "reason": "Frappe Cloud official docs: India-only UPI Autopay monthly mandate, INR 1 authorization charge, INR 100000 maximum mandate, invoices exceeding mandate not auto-debited; GST applies to Indian customers. Manual alternatives and account-specific currency/actual invoice require further verification. No transaction performed.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://vercel.com/docs/pricing/taxes",
+    "status": "under-review",
+    "reason": "Official Vercel tax docs last updated 2026-09-19: displayed prices USD excluding taxes; international VAT/GST collection rollout from 2026-04-01 where required, jurisdiction registration and billing-address dependent. Pro card automatic payment docs https://vercel.com/docs/plans/pro-plan/billing. India-specific registration, GST rate, GSTIN handling and recurring card/UPI success not established; no transaction tested.",
+    "checked_on": "2026-12-16"
   }
 ]
