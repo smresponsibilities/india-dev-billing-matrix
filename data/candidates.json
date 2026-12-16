@@ -190,5 +190,23 @@
     "status": "under-review",
     "reason": "Docker paid subscriptions: official documentation specifies USD charges and card networks Visa, Mastercard, Amex, Discover, JCB, Diners and UnionPay; Stripe Link and US-bank ACH also listed. https://docs.docker.com/faqs/subscription-billing/ describes manual payment retry and limited annual renewal invoicing; India GST collection is not established by its listed tax jurisdictions. Indian card mandate, RuPay, UPI and GSTIN invoice eligibility unverified; no purchase tested.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.netlify.com/manage/billing/manage-payments/",
+    "status": "under-review",
+    "reason": "Netlify official payments docs updated 2026-12-10: credit cards, Apple Pay and Google Pay; enterprise ACH/wire; no PayPal or crypto, no advance credit purchase on credit-based plans, annual prepayment enterprise only. Google Pay does not establish Indian UPI availability. Indian card mandates, INR and GSTIN invoices unverified; no transaction tested.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://render.com/pricing",
+    "status": "under-review",
+    "reason": "Render official pricing lists major credit/debit cards processed by Stripe and a refundable USD 1 verification; monthly workspace billing https://render.com/docs/faq and July 2026 terms https://render.com/terms-update describe monthly arrears, prepaid credit invoices and potential test authorizations. Indian card mandates, GSTIN, UPI and INR unverified; no transaction tested.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.fastly.com/documentation/guides/organizations-and-accounts/billing/paying-your-bill/",
+    "status": "under-review",
+    "reason": "Fastly documentation confirms automatic credit card billing and invoice-specific one-time card payment link. Stripe payment gateway. Manual payment may help with recurring-payment problems but Indian card acceptance is not established. Currency, UPI, Indian GST and GSTIN invoice eligibility unverified; no transaction tested.",
+    "checked_on": "2026-12-16"
   }
 ]
