@@ -52,5 +52,11 @@
     "status": "under-review",
     "reason": "Zoho Catalyst official payment documentation updated 2026-12-09: local currency payments, INR/India account GSTIN or individual/non-registered business declaration, India DC may offer UPI, debit card and net banking and non-recurring modes. Pay-as-you-go and subscription distinguished. Do not infer recurring UPI eligibility; actual checkout and invoices untested. Pricing https://catalyst.zoho.com/pricing.html.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.vultr.com/support/platform/billing/does-vultr-collect-vat-or-sales-tax",
+    "status": "under-review",
+    "reason": "Vultr official documentation lists India 18% tax; USD-only invoicing https://docs.vultr.com/support/platform/billing/does-vultr-support-local-currency-invoicing ; payment methods https://docs.vultr.com/support/platform/billing/what-payment-methods-do-you-accept ; Apple Pay/Google Pay unsupported https://docs.vultr.com/support/platform/billing/are-apple-pay-or-google-pay-accepted-on-vultr . India-specific recurring card success, UPI and actual GST invoice not tested.",
+    "checked_on": "2026-12-16"
   }
 ]
