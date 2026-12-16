@@ -34,5 +34,11 @@
     "status": "under-review",
     "reason": "Azure India billing official docs: UPI and NetBanking alternate methods for MOSP; UPI also supported for MCA accounts. Distinguish one-time bill payment from recurring automatic payment and account type. No transaction tested; tax and invoice entity need separate evidence.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.digitalocean.com/platform/billing/manage-payment-methods/",
+    "status": "under-review",
+    "reason": "Supplementary DigitalOcean payment evidence, official documentation last verified 2026-07-30: Indian cards require international transaction enablement; virtual, electron and prepaid cards not accepted; default method charged automatically each billing cycle. Google Pay wallet option does not establish Indian UPI support. Existing India tax candidate remains separate; consolidate by product at admission, not a second provider. No payment tested.",
+    "checked_on": "2026-12-16"
   }
 ]
