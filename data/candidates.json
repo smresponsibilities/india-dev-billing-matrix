@@ -256,5 +256,35 @@
     "status": "under-review",
     "reason": "Current compute location status. See structured source register; unresolved fields remain unknown.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.cashfree.com/payment-gateway-charges/",
+    "status": "under-review",
+    "reason": "Merchant gateway pricing, payment methods, international card activation, and temporary offer. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.cashfree.com/payment-pages/",
+    "status": "under-review",
+    "reason": "Payment Pages creation, merchant payment acceptance and fee schedule. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://payu.in/pricing/",
+    "status": "under-review",
+    "reason": "Payment gateway merchant pricing and payment methods. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.lemonsqueezy.com/help/getting-started/supported-countries",
+    "status": "under-review",
+    "reason": "Indian merchant payout eligibility and Stripe invitation condition. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.lemonsqueezy.com/help/getting-started/getting-paid",
+    "status": "under-review",
+    "reason": "Bank payout currency conversion. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
   }
 ]

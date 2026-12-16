@@ -16,7 +16,12 @@
         "invoice",
         "billing_entity",
         "indian_account_eligibility",
-        "data_residency"
+        "data_residency",
+        "merchant_upi_acceptance",
+        "merchant_card_acceptance",
+        "merchant_fee_terms",
+        "merchant_payout_eligibility",
+        "merchant_payout_currency"
       ]
     },
     "sources": {
@@ -176,6 +181,46 @@
                   "boolean",
                   "null"
                 ]
+              },
+              "merchant_upi_acceptance": {
+                "type": [
+                  "string",
+                  "integer",
+                  "boolean",
+                  "null"
+                ]
+              },
+              "merchant_card_acceptance": {
+                "type": [
+                  "string",
+                  "integer",
+                  "boolean",
+                  "null"
+                ]
+              },
+              "merchant_fee_terms": {
+                "type": [
+                  "string",
+                  "integer",
+                  "boolean",
+                  "null"
+                ]
+              },
+              "merchant_payout_eligibility": {
+                "type": [
+                  "string",
+                  "integer",
+                  "boolean",
+                  "null"
+                ]
+              },
+              "merchant_payout_currency": {
+                "type": [
+                  "string",
+                  "integer",
+                  "boolean",
+                  "null"
+                ]
               }
             },
             "required": [
@@ -190,7 +235,12 @@
               "invoice",
               "billing_entity",
               "indian_account_eligibility",
-              "data_residency"
+              "data_residency",
+              "merchant_upi_acceptance",
+              "merchant_card_acceptance",
+              "merchant_fee_terms",
+              "merchant_payout_eligibility",
+              "merchant_payout_currency"
             ]
           },
           "evidence": {
@@ -304,6 +354,51 @@
                   "type": "string",
                   "pattern": "^[a-z0-9][a-z0-9-]*$"
                 }
+              },
+              "merchant_upi_acceptance": {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9][a-z0-9-]*$"
+                }
+              },
+              "merchant_card_acceptance": {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9][a-z0-9-]*$"
+                }
+              },
+              "merchant_fee_terms": {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9][a-z0-9-]*$"
+                }
+              },
+              "merchant_payout_eligibility": {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9][a-z0-9-]*$"
+                }
+              },
+              "merchant_payout_currency": {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9][a-z0-9-]*$"
+                }
               }
             },
             "required": []
@@ -327,7 +422,12 @@
                     "invoice",
                     "billing_entity",
                     "indian_account_eligibility",
-                    "data_residency"
+                    "data_residency",
+                    "merchant_upi_acceptance",
+                    "merchant_card_acceptance",
+                    "merchant_fee_terms",
+                    "merchant_payout_eligibility",
+                    "merchant_payout_currency"
                   ]
                 },
                 "value": {
