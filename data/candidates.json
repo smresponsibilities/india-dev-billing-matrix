@@ -46,5 +46,11 @@
     "status": "under-review",
     "reason": "Cloudflare India GST: vendor confirms GST registration from 2023-10-01 and requests customers update full billing address and GST ID. Billing profile instructions https://developers.cloudflare.com/billing/get-started/update-billing-info/. India payment method eligibility, currency and actual invoice not tested; do not infer UPI support.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.catalyst.zoho.com/en/deployment-and-billing/billing/setting-up-payment/",
+    "status": "under-review",
+    "reason": "Zoho Catalyst official payment documentation updated 2026-12-09: local currency payments, INR/India account GSTIN or individual/non-registered business declaration, India DC may offer UPI, debit card and net banking and non-recurring modes. Pay-as-you-go and subscription distinguished. Do not infer recurring UPI eligibility; actual checkout and invoices untested. Pricing https://catalyst.zoho.com/pricing.html.",
+    "checked_on": "2026-12-16"
   }
 ]
