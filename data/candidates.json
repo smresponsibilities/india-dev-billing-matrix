@@ -58,5 +58,11 @@
     "status": "under-review",
     "reason": "Vultr official documentation lists India 18% tax; USD-only invoicing https://docs.vultr.com/support/platform/billing/does-vultr-support-local-currency-invoicing ; payment methods https://docs.vultr.com/support/platform/billing/what-payment-methods-do-you-accept ; Apple Pay/Google Pay unsupported https://docs.vultr.com/support/platform/billing/are-apple-pay-or-google-pay-accepted-on-vultr . India-specific recurring card success, UPI and actual GST invoice not tested.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.hetzner.com/general/billing-and-account-management/billing-at-hetzner/payment-overview/",
+    "status": "under-review",
+    "reason": "Hetzner payment docs updated 2026-11-10: card (Visa, Mastercard, AMEX, UnionPay; automatic except UnionPay), manual bank transfer and PayPal; methods vary by country and account, SEPA EUR only. VAT docs https://docs.hetzner.com/general/billing-and-account-management/billing-at-hetzner/value-added-tax/ list other non-EU countries without vendor VAT, India not separately listed; does not establish Indian GST obligations. Indian account payment eligibility, INR currency, recurring card success and invoices untested.",
+    "checked_on": "2026-12-16"
   }
 ]
