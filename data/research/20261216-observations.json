@@ -347,6 +347,13 @@
       "scope": "Optional USD credit-pack purchase by Personal and Pro team owners",
       "observed_on": "2026-12-16",
       "kind": "official"
+    },
+    {
+      "id": "do-regional-matrix",
+      "url": "https://docs.digitalocean.com/platform/regional-availability/",
+      "scope": "BLR1 explicitly identified for individual products and plans; linked availability and location JSON suitable for deterministic adapter",
+      "observed_on": "2026-12-16",
+      "kind": "official"
     }
   ],
   "records": [
@@ -2294,7 +2301,511 @@
         ]
       },
       "contradictions": []
+    },
+    {
+      "id": "digitalocean-managed-postgresql",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "DigitalOcean",
+        "product": "Managed PostgreSQL",
+        "currency": null,
+        "billing_mode": null,
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": "BLR1 listed available for this database engine; backup, support and control plane locations not established",
+        "merchant_upi_acceptance": null,
+        "merchant_card_acceptance": null,
+        "merchant_fee_terms": null,
+        "merchant_payout_eligibility": null,
+        "merchant_payout_currency": null
+      },
+      "evidence": {
+        "provider": [
+          "do-regional-matrix"
+        ],
+        "product": [
+          "do-regional-matrix"
+        ],
+        "data_residency": [
+          "do-regional-matrix"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "digitalocean-managed-mysql",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "DigitalOcean",
+        "product": "Managed MySQL",
+        "currency": null,
+        "billing_mode": null,
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": "BLR1 listed available for this database engine; backup, support and control plane locations not established",
+        "merchant_upi_acceptance": null,
+        "merchant_card_acceptance": null,
+        "merchant_fee_terms": null,
+        "merchant_payout_eligibility": null,
+        "merchant_payout_currency": null
+      },
+      "evidence": {
+        "provider": [
+          "do-regional-matrix"
+        ],
+        "product": [
+          "do-regional-matrix"
+        ],
+        "data_residency": [
+          "do-regional-matrix"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "digitalocean-managed-mongodb",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "DigitalOcean",
+        "product": "Managed MongoDB",
+        "currency": null,
+        "billing_mode": null,
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": "BLR1 listed available for this database engine; backup, support and control plane locations not established",
+        "merchant_upi_acceptance": null,
+        "merchant_card_acceptance": null,
+        "merchant_fee_terms": null,
+        "merchant_payout_eligibility": null,
+        "merchant_payout_currency": null
+      },
+      "evidence": {
+        "provider": [
+          "do-regional-matrix"
+        ],
+        "product": [
+          "do-regional-matrix"
+        ],
+        "data_residency": [
+          "do-regional-matrix"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "digitalocean-managed-opensearch",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "DigitalOcean",
+        "product": "Managed OpenSearch",
+        "currency": null,
+        "billing_mode": null,
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": "BLR1 listed available for this database engine; backup, support and control plane locations not established",
+        "merchant_upi_acceptance": null,
+        "merchant_card_acceptance": null,
+        "merchant_fee_terms": null,
+        "merchant_payout_eligibility": null,
+        "merchant_payout_currency": null
+      },
+      "evidence": {
+        "provider": [
+          "do-regional-matrix"
+        ],
+        "product": [
+          "do-regional-matrix"
+        ],
+        "data_residency": [
+          "do-regional-matrix"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "digitalocean-managed-kafka",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "DigitalOcean",
+        "product": "Managed Kafka",
+        "currency": null,
+        "billing_mode": null,
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": "BLR1 listed available for this database engine; backup, support and control plane locations not established",
+        "merchant_upi_acceptance": null,
+        "merchant_card_acceptance": null,
+        "merchant_fee_terms": null,
+        "merchant_payout_eligibility": null,
+        "merchant_payout_currency": null
+      },
+      "evidence": {
+        "provider": [
+          "do-regional-matrix"
+        ],
+        "product": [
+          "do-regional-matrix"
+        ],
+        "data_residency": [
+          "do-regional-matrix"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "digitalocean-managed-valkey",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "DigitalOcean",
+        "product": "Managed Valkey",
+        "currency": null,
+        "billing_mode": null,
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": "BLR1 listed available for this database engine; backup, support and control plane locations not established",
+        "merchant_upi_acceptance": null,
+        "merchant_card_acceptance": null,
+        "merchant_fee_terms": null,
+        "merchant_payout_eligibility": null,
+        "merchant_payout_currency": null
+      },
+      "evidence": {
+        "provider": [
+          "do-regional-matrix"
+        ],
+        "product": [
+          "do-regional-matrix"
+        ],
+        "data_residency": [
+          "do-regional-matrix"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "digitalocean-droplets-basic",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "DigitalOcean",
+        "product": "Basic Droplets",
+        "currency": null,
+        "billing_mode": null,
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": "BLR1 listed available for this compute plan; actual placement, payment and backup residency not established",
+        "merchant_upi_acceptance": null,
+        "merchant_card_acceptance": null,
+        "merchant_fee_terms": null,
+        "merchant_payout_eligibility": null,
+        "merchant_payout_currency": null
+      },
+      "evidence": {
+        "provider": [
+          "do-regional-matrix"
+        ],
+        "product": [
+          "do-regional-matrix"
+        ],
+        "data_residency": [
+          "do-regional-matrix"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "digitalocean-droplets-general-purpose",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "DigitalOcean",
+        "product": "General Purpose Droplets",
+        "currency": null,
+        "billing_mode": null,
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": "BLR1 listed available for this compute plan; actual placement, payment and backup residency not established",
+        "merchant_upi_acceptance": null,
+        "merchant_card_acceptance": null,
+        "merchant_fee_terms": null,
+        "merchant_payout_eligibility": null,
+        "merchant_payout_currency": null
+      },
+      "evidence": {
+        "provider": [
+          "do-regional-matrix"
+        ],
+        "product": [
+          "do-regional-matrix"
+        ],
+        "data_residency": [
+          "do-regional-matrix"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "digitalocean-droplets-cpu-optimized",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "DigitalOcean",
+        "product": "CPU-Optimized Droplets",
+        "currency": null,
+        "billing_mode": null,
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": "BLR1 listed available for this compute plan; actual placement, payment and backup residency not established",
+        "merchant_upi_acceptance": null,
+        "merchant_card_acceptance": null,
+        "merchant_fee_terms": null,
+        "merchant_payout_eligibility": null,
+        "merchant_payout_currency": null
+      },
+      "evidence": {
+        "provider": [
+          "do-regional-matrix"
+        ],
+        "product": [
+          "do-regional-matrix"
+        ],
+        "data_residency": [
+          "do-regional-matrix"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "digitalocean-droplets-memory-optimized",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "DigitalOcean",
+        "product": "Memory-Optimized Droplets",
+        "currency": null,
+        "billing_mode": null,
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": "BLR1 listed available for this compute plan; actual placement, payment and backup residency not established",
+        "merchant_upi_acceptance": null,
+        "merchant_card_acceptance": null,
+        "merchant_fee_terms": null,
+        "merchant_payout_eligibility": null,
+        "merchant_payout_currency": null
+      },
+      "evidence": {
+        "provider": [
+          "do-regional-matrix"
+        ],
+        "product": [
+          "do-regional-matrix"
+        ],
+        "data_residency": [
+          "do-regional-matrix"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "digitalocean-droplets-storage-optimized",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "DigitalOcean",
+        "product": "Storage-Optimized Droplets",
+        "currency": null,
+        "billing_mode": null,
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": "BLR1 listed available for this compute plan; actual placement, payment and backup residency not established",
+        "merchant_upi_acceptance": null,
+        "merchant_card_acceptance": null,
+        "merchant_fee_terms": null,
+        "merchant_payout_eligibility": null,
+        "merchant_payout_currency": null
+      },
+      "evidence": {
+        "provider": [
+          "do-regional-matrix"
+        ],
+        "product": [
+          "do-regional-matrix"
+        ],
+        "data_residency": [
+          "do-regional-matrix"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "digitalocean-kubernetes",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "DigitalOcean",
+        "product": "Kubernetes (DOKS)",
+        "currency": null,
+        "billing_mode": null,
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": "BLR1 clusters and bundled shared/dedicated CPU workers listed; v5 and GPU workers not listed in BLR1",
+        "merchant_upi_acceptance": null,
+        "merchant_card_acceptance": null,
+        "merchant_fee_terms": null,
+        "merchant_payout_eligibility": null,
+        "merchant_payout_currency": null
+      },
+      "evidence": {
+        "provider": [
+          "do-regional-matrix"
+        ],
+        "product": [
+          "do-regional-matrix"
+        ],
+        "data_residency": [
+          "do-regional-matrix"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "digitalocean-regional-load-balancers",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "DigitalOcean",
+        "product": "Regional Load Balancers",
+        "currency": null,
+        "billing_mode": null,
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": "BLR1 listed as available; actual routing and processing residency not guaranteed",
+        "merchant_upi_acceptance": null,
+        "merchant_card_acceptance": null,
+        "merchant_fee_terms": null,
+        "merchant_payout_eligibility": null,
+        "merchant_payout_currency": null
+      },
+      "evidence": {
+        "provider": [
+          "do-regional-matrix"
+        ],
+        "product": [
+          "do-regional-matrix"
+        ],
+        "data_residency": [
+          "do-regional-matrix"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "digitalocean-global-load-balancers",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "DigitalOcean",
+        "product": "Global Load Balancers",
+        "currency": null,
+        "billing_mode": null,
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": "BLR1 listed as available; global traffic routing not restricted to India",
+        "merchant_upi_acceptance": null,
+        "merchant_card_acceptance": null,
+        "merchant_fee_terms": null,
+        "merchant_payout_eligibility": null,
+        "merchant_payout_currency": null
+      },
+      "evidence": {
+        "provider": [
+          "do-regional-matrix"
+        ],
+        "product": [
+          "do-regional-matrix"
+        ],
+        "data_residency": [
+          "do-regional-matrix"
+        ]
+      },
+      "contradictions": []
     }
   ],
-  "notes": "Account-level rules are attached to individual products only where the source explicitly names their scope. No actual transaction, individual account eligibility or residency is inferred.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null.\nThird expansion: Product-level partial observations; unknown fields retained and no physical testing or transactions claimed.\nFourth expansion: Brevo India excludes SMS and phone, allows WhatsApp; separate product-channel eligibility requires further review. Workers products share one account minimum, not five independent charges.\nFifth expansion: Merchant acceptance and merchant payout fields are distinct from paying for SaaS; do not copy these into customer payment fields.\nSixth expansion: MongoDB Indian card conversion is not universal INR invoice pricing; RBI authorization threshold is distinct from the vendor's monthly mandate cap. Netlify's global Google Pay documentation does not establish India UPI."
+  "notes": "Account-level rules are attached to individual products only where the source explicitly names their scope. No actual transaction, individual account eligibility or residency is inferred.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null.\nThird expansion: Product-level partial observations; unknown fields retained and no physical testing or transactions claimed.\nFourth expansion: Brevo India excludes SMS and phone, allows WhatsApp; separate product-channel eligibility requires further review. Workers products share one account minimum, not five independent charges.\nFifth expansion: Merchant acceptance and merchant payout fields are distinct from paying for SaaS; do not copy these into customer payment fields.\nSixth expansion: MongoDB Indian card conversion is not universal INR invoice pricing; RBI authorization threshold is distinct from the vendor's monthly mandate cap. Netlify's global Google Pay documentation does not establish India UPI.\nSeventh expansion: DigitalOcean provides official availability/location JSON links; no adapter executed yet. Product availability is not a data residency guarantee or proof of Indian payment acceptance."
 }

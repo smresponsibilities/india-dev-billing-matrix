@@ -328,5 +328,11 @@
     "status": "under-review",
     "reason": "Optional USD credit-pack purchase by Personal and Pro team owners. Unknown fields remain under review.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.digitalocean.com/platform/regional-availability/",
+    "status": "under-review",
+    "reason": "BLR1 explicitly identified for individual products and plans; linked availability and location JSON suitable for deterministic adapter. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
   }
 ]
