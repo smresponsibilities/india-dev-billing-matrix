@@ -106,5 +106,17 @@
     "status": "under-review",
     "reason": "Akamai Cloud (Linode) official tax page search index documents India GST 18% since 2019-10-01; direct page fetch failed, recheck before admission. Official billing FAQ https://techdocs.akamai.com/cloud-computing/docs/billing-faqs confirms USD-only payments, major cards, Google Pay and PayPal generally, invoice tax ID via billing contact. Recurring method docs https://techdocs.akamai.com/cloud-computing/docs/manage-payment-methods. Indian card acceptance and UPI unverified; Google Pay not proof of UPI. No transaction.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.hostinger.com/support/1583236-what-payment-methods-are-available-at-hostinger/",
+    "status": "under-review",
+    "reason": "Hostinger India INR checkout supports UPI/card AutoPay mandates; mandate maximum is not the amount charged. Official invoice docs https://www.hostinger.com/support/5401907-how-to-download-invoices-for-hostinger-purchases/ establish Indian GST invoices for valid tax IDs; details must precede payment and issued invoices cannot be modified. Product-specific renewal terms and actual transaction untested.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.godaddy.com/en-in/help/payment-methods-we-accept-for-purchases-8061",
+    "status": "under-review",
+    "reason": "GoDaddy India official payment docs include UPI via CCAvenue. Tax collection in India documented https://www.godaddy.com/en-in/help/godaddy-taxes-outside-the-united-states-24726 and tax ID configuration https://www.godaddy.com/en-in/help/add-my-tax-id-40686. Actual checkout, recurring UPI, tax invoice eligibility and product-specific renewal behavior untested.",
+    "checked_on": "2026-12-16"
   }
 ]
