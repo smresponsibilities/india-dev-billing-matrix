@@ -136,5 +136,23 @@
     "status": "under-review",
     "reason": "Oracle OCI India free-tier FAQ documents card verification and temporary authorization holds typically released in 3–5 days; credit cards and credit-like debit cards accepted, PIN debit, virtual, single-use and prepaid cards excluded. Paid account India-specific recurring payment, INR invoicing, GSTIN and UPI not established; no account creation or payment tested.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://help.figma.com/hc/en-us/articles/4418838088983-Sales-tax-and-VAT",
+    "status": "under-review",
+    "reason": "Figma official tax documentation, India section, retrieved 2026-12-16: India-addressed teams/organizations incur GST unless a valid GSTIN is provided; reverse-charge reporting may apply. Conditional refunds for invoices within 30 days documented. India payment methods, INR settlement, billing entity and actual invoices unverified; no transaction.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://support.atlassian.com/loom/docs/payment-with-an-india-issued-debit-or-credit-card/",
+    "status": "under-review",
+    "reason": "Loom official product-specific documentation retrieved 2026-12-16: India-issued debit/credit cards supported, issuer authentication may be required; affected renewal/true-up payments have 24-hour advance notice and emailed authentication link. International transactions may need enabling. Do not generalize to Jira/Confluence; UPI, INR, GSTIN and actual payment success unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://help.openai.com/en/articles/10421635-multicurrency-billing",
+    "status": "under-review",
+    "reason": "OpenAI official multi-currency billing page retrieved 2026-12-16 lists INR for India and UPI for ChatGPT Go/Plus web subscriptions. Do not extrapolate to API, app-store billing or other plans. Currency migration may require resubscription after current period. GSTIN, invoicing entity and actual checkout untested.",
+    "checked_on": "2026-12-16"
   }
 ]
