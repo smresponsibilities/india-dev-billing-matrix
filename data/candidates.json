@@ -196,5 +196,65 @@
     "status": "under-review",
     "reason": "DynamoDB India endpoints. Payment and residency not inferred beyond source scope.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://help.brevo.com/hc/en-us/articles/40268912953106-About-billing-with-Brevo-India-Brevo-CRM-Solutions-Limited",
+    "status": "under-review",
+    "reason": "India entity eligibility, payment methods, currency, GST invoices and channel restrictions. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://help.brevo.com/hc/en-us/articles/209296265-Available-payment-methods-in-Brevo",
+    "status": "under-review",
+    "reason": "UPI including AutoPay and card support. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://developers.cloudflare.com/workers/platform/pricing/",
+    "status": "under-review",
+    "reason": "Workers Paid account pricing and explicitly included products. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.github.com/en/billing/concepts/product-billing/github-actions",
+    "status": "under-review",
+    "reason": "Runner compute and storage pricing. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.github.com/en/billing/concepts/product-billing/github-packages",
+    "status": "under-review",
+    "reason": "Packages storage usage shared with Actions artifacts. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.oracle.com/en-us/iaas/api/",
+    "status": "under-review",
+    "reason": "Mumbai and Hyderabad endpoint documentation. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.oracle.com/en-us/iaas/Content/Compute/Tasks/compute-clusters.htm",
+    "status": "under-review",
+    "reason": "Mumbai and Hyderabad compute cluster support. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.oracle.com/en-us/iaas/Content/lustre/overview.htm",
+    "status": "under-review",
+    "reason": "Mumbai Lustre availability. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://blogs.vultr.com/Vultr-expands-in-India-now-available-in-Bangalore-and-Delhi-NCR",
+    "status": "under-review",
+    "reason": "Historical India cloud compute rollout. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://status.vultr.com/",
+    "status": "under-review",
+    "reason": "Current compute location status. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
   }
 ]

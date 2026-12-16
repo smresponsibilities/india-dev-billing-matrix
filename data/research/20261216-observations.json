@@ -188,6 +188,76 @@
       "scope": "DynamoDB India endpoints",
       "observed_on": "2026-12-16",
       "kind": "official"
+    },
+    {
+      "id": "brevo-india",
+      "url": "https://help.brevo.com/hc/en-us/articles/40268912953106-About-billing-with-Brevo-India-Brevo-CRM-Solutions-Limited",
+      "scope": "India entity eligibility, payment methods, currency, GST invoices and channel restrictions",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "brevo-payment",
+      "url": "https://help.brevo.com/hc/en-us/articles/209296265-Available-payment-methods-in-Brevo",
+      "scope": "UPI including AutoPay and card support",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "workers-price",
+      "url": "https://developers.cloudflare.com/workers/platform/pricing/",
+      "scope": "Workers Paid account pricing and explicitly included products",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "github-actions-billing",
+      "url": "https://docs.github.com/en/billing/concepts/product-billing/github-actions",
+      "scope": "Runner compute and storage pricing",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "github-packages-billing",
+      "url": "https://docs.github.com/en/billing/concepts/product-billing/github-packages",
+      "scope": "Packages storage usage shared with Actions artifacts",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "oci-endpoints",
+      "url": "https://docs.oracle.com/en-us/iaas/api/",
+      "scope": "Mumbai and Hyderabad endpoint documentation",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "oci-compute-clusters",
+      "url": "https://docs.oracle.com/en-us/iaas/Content/Compute/Tasks/compute-clusters.htm",
+      "scope": "Mumbai and Hyderabad compute cluster support",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "oci-lustre",
+      "url": "https://docs.oracle.com/en-us/iaas/Content/lustre/overview.htm",
+      "scope": "Mumbai Lustre availability",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "vultr-india",
+      "url": "https://blogs.vultr.com/Vultr-expands-in-India-now-available-in-Bangalore-and-Delhi-NCR",
+      "scope": "Historical India cloud compute rollout",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "vultr-status",
+      "url": "https://status.vultr.com/",
+      "scope": "Current compute location status",
+      "observed_on": "2026-12-16",
+      "kind": "official"
     }
   ],
   "records": [
@@ -1094,7 +1164,447 @@
         ]
       },
       "contradictions": []
+    },
+    {
+      "id": "brevo-india-account",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "Brevo",
+        "product": "India billing account",
+        "currency": "INR only",
+        "billing_mode": null,
+        "metering": null,
+        "upi_manual": true,
+        "upi_autopay": true,
+        "gstin": true,
+        "invoice": "GST invoices",
+        "billing_entity": "Brevo CRM Solutions Limited",
+        "indian_account_eligibility": "New qualifying accounts from 2026-10-29; optional irreversible entity switch only before first paid invoice",
+        "data_residency": null
+      },
+      "evidence": {
+        "provider": [
+          "brevo-india"
+        ],
+        "product": [
+          "brevo-india"
+        ],
+        "currency": [
+          "brevo-india"
+        ],
+        "upi_manual": [
+          "brevo-india"
+        ],
+        "upi_autopay": [
+          "brevo-india"
+        ],
+        "gstin": [
+          "brevo-india"
+        ],
+        "invoice": [
+          "brevo-india"
+        ],
+        "billing_entity": [
+          "brevo-india"
+        ],
+        "indian_account_eligibility": [
+          "brevo-india"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "cloudflare-workers",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "Cloudflare",
+        "product": "Workers",
+        "currency": "USD displayed prices",
+        "billing_mode": "Included in shared Workers Paid account minimum USD 5/month; usage over included allowance billed separately",
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": null
+      },
+      "evidence": {
+        "provider": [
+          "workers-price"
+        ],
+        "product": [
+          "workers-price"
+        ],
+        "currency": [
+          "workers-price"
+        ],
+        "billing_mode": [
+          "workers-price"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "cloudflare-pages-functions",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "Cloudflare",
+        "product": "Pages Functions",
+        "currency": "USD displayed prices",
+        "billing_mode": "Included in shared Workers Paid account minimum USD 5/month; usage over included allowance billed separately",
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": null
+      },
+      "evidence": {
+        "provider": [
+          "workers-price"
+        ],
+        "product": [
+          "workers-price"
+        ],
+        "currency": [
+          "workers-price"
+        ],
+        "billing_mode": [
+          "workers-price"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "cloudflare-workers-kv",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "Cloudflare",
+        "product": "Workers KV",
+        "currency": "USD displayed prices",
+        "billing_mode": "Included in shared Workers Paid account minimum USD 5/month; usage over included allowance billed separately",
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": null
+      },
+      "evidence": {
+        "provider": [
+          "workers-price"
+        ],
+        "product": [
+          "workers-price"
+        ],
+        "currency": [
+          "workers-price"
+        ],
+        "billing_mode": [
+          "workers-price"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "cloudflare-hyperdrive",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "Cloudflare",
+        "product": "Hyperdrive",
+        "currency": "USD displayed prices",
+        "billing_mode": "Included in shared Workers Paid account minimum USD 5/month; usage over included allowance billed separately",
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": null
+      },
+      "evidence": {
+        "provider": [
+          "workers-price"
+        ],
+        "product": [
+          "workers-price"
+        ],
+        "currency": [
+          "workers-price"
+        ],
+        "billing_mode": [
+          "workers-price"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "cloudflare-durable-objects",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "Cloudflare",
+        "product": "Durable Objects",
+        "currency": "USD displayed prices",
+        "billing_mode": "Included in shared Workers Paid account minimum USD 5/month; usage over included allowance billed separately",
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": null
+      },
+      "evidence": {
+        "provider": [
+          "workers-price"
+        ],
+        "product": [
+          "workers-price"
+        ],
+        "currency": [
+          "workers-price"
+        ],
+        "billing_mode": [
+          "workers-price"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "github-actions",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "GitHub",
+        "product": "Actions",
+        "currency": "USD displayed usage pricing",
+        "billing_mode": null,
+        "metering": "Runner minutes by type; storage hourly accrual",
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": null
+      },
+      "evidence": {
+        "provider": [
+          "github-actions-billing"
+        ],
+        "product": [
+          "github-actions-billing"
+        ],
+        "currency": [
+          "github-actions-billing"
+        ],
+        "metering": [
+          "github-actions-billing"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "github-packages",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "GitHub",
+        "product": "Packages",
+        "currency": null,
+        "billing_mode": null,
+        "metering": "Storage consumption shared with Actions artifacts",
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": null
+      },
+      "evidence": {
+        "provider": [
+          "github-packages-billing"
+        ],
+        "product": [
+          "github-packages-billing"
+        ],
+        "metering": [
+          "github-packages-billing"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "oci-object-storage",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "Oracle Cloud Infrastructure",
+        "product": "Object Storage",
+        "currency": null,
+        "billing_mode": null,
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": "Mumbai and Hyderabad service endpoints; actual residency and backups unknown"
+      },
+      "evidence": {
+        "provider": [
+          "oci-endpoints"
+        ],
+        "product": [
+          "oci-endpoints"
+        ],
+        "data_residency": [
+          "oci-endpoints"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "oci-file-storage",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "Oracle Cloud Infrastructure",
+        "product": "File Storage",
+        "currency": null,
+        "billing_mode": null,
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": "Hyderabad file storage endpoint; actual residency and backups unknown"
+      },
+      "evidence": {
+        "provider": [
+          "oci-endpoints"
+        ],
+        "product": [
+          "oci-endpoints"
+        ],
+        "data_residency": [
+          "oci-endpoints"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "oci-compute-clusters",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "Oracle Cloud Infrastructure",
+        "product": "Compute Clusters",
+        "currency": null,
+        "billing_mode": null,
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": "Mumbai and Hyderabad listed; actual residency and backups unknown"
+      },
+      "evidence": {
+        "provider": [
+          "oci-compute-clusters"
+        ],
+        "product": [
+          "oci-compute-clusters"
+        ],
+        "data_residency": [
+          "oci-compute-clusters"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "oci-file-storage-lustre",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "Oracle Cloud Infrastructure",
+        "product": "File Storage with Lustre",
+        "currency": null,
+        "billing_mode": null,
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": "Mumbai listed; actual residency and backups unknown"
+      },
+      "evidence": {
+        "provider": [
+          "oci-lustre"
+        ],
+        "product": [
+          "oci-lustre"
+        ],
+        "data_residency": [
+          "oci-lustre"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "vultr-cloud-compute",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "Vultr",
+        "product": "Cloud Compute",
+        "currency": null,
+        "billing_mode": null,
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": "Mumbai and Bangalore in current status; Delhi NCR in historical launch announcement; product variants and residency unknown"
+      },
+      "evidence": {
+        "provider": [
+          "vultr-india"
+        ],
+        "product": [
+          "vultr-india"
+        ],
+        "data_residency": [
+          "vultr-india",
+          "vultr-status"
+        ]
+      },
+      "contradictions": []
     }
   ],
-  "notes": "Account-level rules are attached to individual products only where the source explicitly names their scope. No actual transaction, individual account eligibility or residency is inferred.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null.\nThird expansion: Product-level partial observations; unknown fields retained and no physical testing or transactions claimed."
+  "notes": "Account-level rules are attached to individual products only where the source explicitly names their scope. No actual transaction, individual account eligibility or residency is inferred.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null.\nThird expansion: Product-level partial observations; unknown fields retained and no physical testing or transactions claimed.\nFourth expansion: Brevo India excludes SMS and phone, allows WhatsApp; separate product-channel eligibility requires further review. Workers products share one account minimum, not five independent charges."
 }
