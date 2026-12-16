@@ -130,5 +130,71 @@
     "status": "under-review",
     "reason": "Individual Copilot billing documentation gives monthly AI Credits. General India payment documentation https://docs.github.com/en/billing/how-tos/set-up-payment/india-one-time-payments is not proof of Copilot-specific mandate or actual transaction.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://supabase.com/docs/guides/platform/billing-faq",
+    "status": "under-review",
+    "reason": "Organization invoices denominated in USD; credit card conversion and tax information. Payment and residency not inferred beyond source scope.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://supabase.com/regions",
+    "status": "under-review",
+    "reason": "Postgres, Auth, Storage geographic scope; Mumbai region. Payment and residency not inferred beyond source scope.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://supabase.com/docs/guides/platform/credits",
+    "status": "under-review",
+    "reason": "Organization upfront credit purchases and invoices. Payment and residency not inferred beyond source scope.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://supabase.com/docs/guides/functions/regional-invocation",
+    "status": "under-review",
+    "reason": "Optional Mumbai region for function invocation. Payment and residency not inferred beyond source scope.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.digitalocean.com/products/spaces/details/availability/",
+    "status": "under-review",
+    "reason": "Standard available at BLR1; Cold unavailable there; CDN separate. Payment and residency not inferred beyond source scope.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.digitalocean.com/products/spaces/details/pricing/",
+    "status": "under-review",
+    "reason": "Standard storage USD 5 monthly base. Payment and residency not inferred beyond source scope.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.aws.amazon.com/ec2/latest/instancetypes/ec2-instance-regions.html",
+    "status": "under-review",
+    "reason": "EC2 region-specific instance types. Payment and residency not inferred beyond source scope.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.aws.amazon.com/general/latest/gr/rds-service.html",
+    "status": "under-review",
+    "reason": "RDS Mumbai and Hyderabad endpoints. Payment and residency not inferred beyond source scope.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-express-Endpoints.html",
+    "status": "under-review",
+    "reason": "S3 Express One Zone India regional/AZ availability. Payment and residency not inferred beyond source scope.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.aws.amazon.com/general/latest/gr/lambda-service.html",
+    "status": "under-review",
+    "reason": "Lambda India endpoints. Payment and residency not inferred beyond source scope.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.aws.amazon.com/general/latest/gr/ddb.html",
+    "status": "under-review",
+    "reason": "DynamoDB India endpoints. Payment and residency not inferred beyond source scope.",
+    "checked_on": "2026-12-16"
   }
 ]

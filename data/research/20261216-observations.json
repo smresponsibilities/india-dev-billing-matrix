@@ -111,6 +111,83 @@
       "scope": "GitHub general India payment routes; not independent Copilot checkout verification",
       "observed_on": "2026-12-16",
       "kind": "official"
+    },
+    {
+      "id": "supabase-billing",
+      "url": "https://supabase.com/docs/guides/platform/billing-faq",
+      "scope": "Organization invoices denominated in USD; credit card conversion and tax information",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "supabase-regions",
+      "url": "https://supabase.com/regions",
+      "scope": "Postgres, Auth, Storage geographic scope; Mumbai region",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "supabase-credits",
+      "url": "https://supabase.com/docs/guides/platform/credits",
+      "scope": "Organization upfront credit purchases and invoices",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "supabase-edge-regions",
+      "url": "https://supabase.com/docs/guides/functions/regional-invocation",
+      "scope": "Optional Mumbai region for function invocation",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "do-spaces-availability",
+      "url": "https://docs.digitalocean.com/products/spaces/details/availability/",
+      "scope": "Standard available at BLR1; Cold unavailable there; CDN separate",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "do-spaces-pricing",
+      "url": "https://docs.digitalocean.com/products/spaces/details/pricing/",
+      "scope": "Standard storage USD 5 monthly base",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "aws-ec2-regions",
+      "url": "https://docs.aws.amazon.com/ec2/latest/instancetypes/ec2-instance-regions.html",
+      "scope": "EC2 region-specific instance types",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "aws-rds-regions",
+      "url": "https://docs.aws.amazon.com/general/latest/gr/rds-service.html",
+      "scope": "RDS Mumbai and Hyderabad endpoints",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "aws-s3-express",
+      "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-express-Endpoints.html",
+      "scope": "S3 Express One Zone India regional/AZ availability",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "aws-lambda-regions",
+      "url": "https://docs.aws.amazon.com/general/latest/gr/lambda-service.html",
+      "scope": "Lambda India endpoints",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "aws-ddb-regions",
+      "url": "https://docs.aws.amazon.com/general/latest/gr/ddb.html",
+      "scope": "DynamoDB India endpoints",
+      "observed_on": "2026-12-16",
+      "kind": "official"
     }
   ],
   "records": [
@@ -631,7 +708,393 @@
         ]
       },
       "contradictions": []
+    },
+    {
+      "id": "supabase-postgres",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "Supabase",
+        "product": "Postgres database",
+        "currency": null,
+        "billing_mode": null,
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": "Provider states this component stays in chosen region; Mumbai available; backups, logs and subprocessors not established"
+      },
+      "evidence": {
+        "provider": [
+          "supabase-regions"
+        ],
+        "product": [
+          "supabase-regions"
+        ],
+        "data_residency": [
+          "supabase-regions"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "supabase-auth",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "Supabase",
+        "product": "Auth",
+        "currency": null,
+        "billing_mode": null,
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": "Provider states this component stays in chosen region; Mumbai available; backups, logs and subprocessors not established"
+      },
+      "evidence": {
+        "provider": [
+          "supabase-regions"
+        ],
+        "product": [
+          "supabase-regions"
+        ],
+        "data_residency": [
+          "supabase-regions"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "supabase-storage",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "Supabase",
+        "product": "Storage",
+        "currency": null,
+        "billing_mode": null,
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": "Provider states this component stays in chosen region; Mumbai available; backups, logs and subprocessors not established"
+      },
+      "evidence": {
+        "provider": [
+          "supabase-regions"
+        ],
+        "product": [
+          "supabase-regions"
+        ],
+        "data_residency": [
+          "supabase-regions"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "supabase-organization-billing",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "Supabase",
+        "product": "Organization subscription",
+        "currency": "USD invoice",
+        "billing_mode": "monthly invoice or upfront credits",
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": "USD invoice; separate invoice for credit top-up",
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": null
+      },
+      "evidence": {
+        "provider": [
+          "supabase-billing"
+        ],
+        "product": [
+          "supabase-billing"
+        ],
+        "currency": [
+          "supabase-billing"
+        ],
+        "billing_mode": [
+          "supabase-billing",
+          "supabase-credits"
+        ],
+        "invoice": [
+          "supabase-billing",
+          "supabase-credits"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "supabase-edge-functions",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "Supabase",
+        "product": "Edge Functions",
+        "currency": null,
+        "billing_mode": null,
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": "Mumbai invocation region selectable; not an exclusive residency guarantee"
+      },
+      "evidence": {
+        "provider": [
+          "supabase-edge-regions"
+        ],
+        "product": [
+          "supabase-edge-regions"
+        ],
+        "data_residency": [
+          "supabase-edge-regions"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "digitalocean-spaces-standard",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "DigitalOcean",
+        "product": "Spaces Standard Storage",
+        "currency": "USD displayed pricing",
+        "billing_mode": "monthly subscription; USD 5 base",
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": "BLR1 available for Standard; backup and CDN location not guaranteed"
+      },
+      "evidence": {
+        "provider": [
+          "do-spaces-availability"
+        ],
+        "product": [
+          "do-spaces-availability"
+        ],
+        "currency": [
+          "do-spaces-pricing"
+        ],
+        "billing_mode": [
+          "do-spaces-pricing"
+        ],
+        "data_residency": [
+          "do-spaces-availability"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "digitalocean-spaces-cold",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "DigitalOcean",
+        "product": "Spaces Cold Storage",
+        "currency": null,
+        "billing_mode": null,
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": "BLR1 not listed as available in 2026-12-15 availability matrix; not proof of broader service residency"
+      },
+      "evidence": {
+        "provider": [
+          "do-spaces-availability"
+        ],
+        "product": [
+          "do-spaces-availability"
+        ],
+        "data_residency": [
+          "do-spaces-availability"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "aws-ec2",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "AWS",
+        "product": "EC2",
+        "currency": null,
+        "billing_mode": null,
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": "Mumbai (ap-south-1) and Hyderabad (ap-south-2) regional availability documented; actual data residency, backups and payment scope not established"
+      },
+      "evidence": {
+        "provider": [
+          "aws-ec2-regions"
+        ],
+        "product": [
+          "aws-ec2-regions"
+        ],
+        "data_residency": [
+          "aws-ec2-regions"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "aws-rds",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "AWS",
+        "product": "RDS",
+        "currency": null,
+        "billing_mode": null,
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": "Mumbai (ap-south-1) and Hyderabad (ap-south-2) regional availability documented; actual data residency, backups and payment scope not established"
+      },
+      "evidence": {
+        "provider": [
+          "aws-rds-regions"
+        ],
+        "product": [
+          "aws-rds-regions"
+        ],
+        "data_residency": [
+          "aws-rds-regions"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "aws-s3-express-one-zone",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "AWS",
+        "product": "S3 Express One Zone",
+        "currency": null,
+        "billing_mode": null,
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": "Mumbai (ap-south-1) and Hyderabad (ap-south-2) regional availability documented; actual data residency, backups and payment scope not established"
+      },
+      "evidence": {
+        "provider": [
+          "aws-s3-express"
+        ],
+        "product": [
+          "aws-s3-express"
+        ],
+        "data_residency": [
+          "aws-s3-express"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "aws-lambda",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "AWS",
+        "product": "Lambda",
+        "currency": null,
+        "billing_mode": null,
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": "Mumbai (ap-south-1) and Hyderabad (ap-south-2) regional availability documented; actual data residency, backups and payment scope not established"
+      },
+      "evidence": {
+        "provider": [
+          "aws-lambda-regions"
+        ],
+        "product": [
+          "aws-lambda-regions"
+        ],
+        "data_residency": [
+          "aws-lambda-regions"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "aws-dynamodb",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "provider": "AWS",
+        "product": "DynamoDB",
+        "currency": null,
+        "billing_mode": null,
+        "metering": null,
+        "upi_manual": null,
+        "upi_autopay": null,
+        "gstin": null,
+        "invoice": null,
+        "billing_entity": null,
+        "indian_account_eligibility": null,
+        "data_residency": "Mumbai (ap-south-1) and Hyderabad (ap-south-2) regional availability documented; actual data residency, backups and payment scope not established"
+      },
+      "evidence": {
+        "provider": [
+          "aws-ddb-regions"
+        ],
+        "product": [
+          "aws-ddb-regions"
+        ],
+        "data_residency": [
+          "aws-ddb-regions"
+        ]
+      },
+      "contradictions": []
     }
   ],
-  "notes": "Account-level rules are attached to individual products only where the source explicitly names their scope. No actual transaction, individual account eligibility or residency is inferred.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null."
+  "notes": "Account-level rules are attached to individual products only where the source explicitly names their scope. No actual transaction, individual account eligibility or residency is inferred.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null.\nThird expansion: Product-level partial observations; unknown fields retained and no physical testing or transactions claimed."
 }
