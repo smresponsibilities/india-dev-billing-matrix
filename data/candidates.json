@@ -28,5 +28,11 @@
     "status": "under-review",
     "reason": "Google Cloud: qualified India organizations may use UPI manual or recurring payments; INR eligibility https://docs.cloud.google.com/billing/docs/how-to/payment-methods; India identity verification https://docs.cloud.google.com/billing/docs/how-to/create-billing-account; tax depends on contracting entity https://docs.cloud.google.com/billing/docs/resources/vat-overview. Do not generalize to all accounts; no payment tested.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/cost-management-billing/understand/pay-bill",
+    "status": "under-review",
+    "reason": "Azure India billing official docs: UPI and NetBanking alternate methods for MOSP; UPI also supported for MCA accounts. Distinguish one-time bill payment from recurring automatic payment and account type. No transaction tested; tax and invoice entity need separate evidence.",
+    "checked_on": "2026-12-16"
   }
 ]
