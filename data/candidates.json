@@ -130,5 +130,11 @@
     "status": "under-review",
     "reason": "BigRock India official payment options document UPI and GST on local transactions; GSTIN invoice policy https://www.bigrock.in/help/article/GST-FAQs and invoice download https://www.bigrock.in/help/article/Download-or-Print-your-Invoices-or-Receipts-in-BigRock. Verify product-specific renewal methods, actual checkout and invoices; no transaction performed.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.oracle.com/in/cloud/free/faq/",
+    "status": "under-review",
+    "reason": "Oracle OCI India free-tier FAQ documents card verification and temporary authorization holds typically released in 3–5 days; credit cards and credit-like debit cards accepted, PIN debit, virtual, single-use and prepaid cards excluded. Paid account India-specific recurring payment, INR invoicing, GSTIN and UPI not established; no account creation or payment tested.",
+    "checked_on": "2026-12-16"
   }
 ]
