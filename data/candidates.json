@@ -100,5 +100,11 @@
     "status": "under-review",
     "reason": "Official deployshed billing docs reviewed 2026-12-16: INR Hobby 400/month and Pro 1499/month, UPI AutoPay/card mandates through Razorpay, maximum INR 15000 per debit, usage charge trigger INR 1500, GST 18% where applicable, GSTIN and invoice support. Free app compute runs on user-provided laptop except static sites. Vendor claims; company identity, actual checkout and invoice not tested.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://techdocs.akamai.com/cloud-computing/docs/tax-information",
+    "status": "under-review",
+    "reason": "Akamai Cloud (Linode) official tax page search index documents India GST 18% since 2019-10-01; direct page fetch failed, recheck before admission. Official billing FAQ https://techdocs.akamai.com/cloud-computing/docs/billing-faqs confirms USD-only payments, major cards, Google Pay and PayPal generally, invoice tax ID via billing contact. Recurring method docs https://techdocs.akamai.com/cloud-computing/docs/manage-payment-methods. Indian card acceptance and UPI unverified; Google Pay not proof of UPI. No transaction.",
+    "checked_on": "2026-12-16"
   }
 ]
