@@ -22,5 +22,113 @@
     "status": "under-review",
     "reason": "DigitalOcean: India tax documentation specifies USD invoices; India-issued cards must enable international transactions per https://docs.digitalocean.com/platform/billing/manage-payment-methods/. Confirm product-level scope; no payment tested.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.cloud.google.com/billing/docs/resources/currency",
+    "status": "under-review",
+    "reason": "Google Cloud self-serve Cloud Billing: India INR, credit/debit cards; qualified organizations can use manual or recurring UPI (https://docs.cloud.google.com/billing/docs/resources/upi-payment-india). Google Cloud India Private Limited sales to Indian billing addresses subject to 18% GST (https://docs.cloud.google.com/billing/docs/resources/vat-overview). Mandatory identity verification for Indian addresses (https://docs.cloud.google.com/billing/docs/how-to/create-billing-account). Automatic card charges above INR 15000 may be declined; exact product-level scope and residency unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/cost-management-billing/understand/pay-bill",
+    "status": "under-review",
+    "reason": "Azure subscription billing: India Visa/Mastercard debit and credit cards; one-time payment route and RBI recurring restrictions described. Storage of card information for recurring charges restricted per https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/change-credit-card. Account agreement, entity, GST and product region need verification; no payment test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://razorpay.com/pricing/",
+    "status": "under-review",
+    "reason": "Razorpay Payment Gateway: merchant acceptance of UPI, debit/credit cards, net banking, wallets, EMI and pay-later documented. This is acceptance, not payment for developer SaaS. Onboarding, settlement, GST and product-specific conditions remain open.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://support.stripe.com/questions/moving-to-invite-only-in-india",
+    "status": "under-review",
+    "reason": "Stripe Payments: new Indian businesses need invitation; https://stripe.com/in/contact/sales states focus on international expansion. Merchant acceptance distinct from SaaS purchasing. Settlement currencies, actual acceptance and tax conditions unverified.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://developers.cloudflare.com/billing/understand/sales-tax/",
+    "status": "under-review",
+    "reason": "Cloudflare account billing: Cloudflare Inc. registered for Indian GST since October 2023. Product-specific payment methods, currency, invoicing and data residency not established by this tax page; hold product admission.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://help.openai.com/en/articles/8264644-setting-up-and-managing-prepaid-api-billing",
+    "status": "under-review",
+    "reason": "OpenAI API prepaid billing: purchased credits and automatic recharge documented; standard credit/debit cards only, prepaid cards excluded per https://help.openai.com/en/articles/7232916-why-was-my-credit-card-declined. India-specific INR, UPI, GST and regional eligibility still need primary evidence. Do not transfer ChatGPT subscription billing claims to API.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.godaddy.com/en-in/help/payment-methods-we-accept-for-purchases-8061",
+    "status": "under-review",
+    "reason": "GoDaddy India purchase documentation describes UPI. Domain registration versus renewals, exact account eligibility and currency not yet established; hold product admission.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.e2enetworks.com/myaccount/billing/get-started/",
+    "status": "under-review",
+    "reason": "E2E Cloud MyAccount: INR credits plus GST, Razorpay card/net banking/UPI/wallet payments, USD card via Stripe, invoice after credit purchase. Postpaid invoice payment via https://docs.e2enetworks.com/myaccount/billing/how-to/pay-an-invoice/; Indian onboarding https://docs.e2enetworks.com/myaccount/account/how-to/sign-up-as-an-indian-customer/. Scope is MyAccount, not all E2E products. No payment test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.e2enetworks.com/tir/tir-billing/get-started/",
+    "status": "under-review",
+    "reason": "E2E TIR: prepaid and postpaid accounts; INR card/net banking/wallet/UPI, non-INR card. https://docs.e2enetworks.com/tir/tir-billing/how-to/set-up-autopay/ documents bank mandate/card/UPI for INR automatic top-up, GST and balance trigger. https://docs.e2enetworks.com/tir/tir-billing/how-to/manage-your-billing-profile/ documents GSTIN validation. Residency and physical payment unverified.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://neevcloud.com/pricing",
+    "status": "under-review",
+    "reason": "NeevCloud official pricing explicitly covers GPU Pods, GPU VMs, CPU VMs, Dedicated Models (hourly), Sandboxes and Agents (per second), Model APIs (per million tokens), attached/network storage. Prepaid credits, INR or USD, taxes excluded. Payment rail, GSTIN, exact billing entity and residency remain unknown. Product-scoped observations held separately.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://shakticloud.ai/pricing/",
+    "status": "under-review",
+    "reason": "Yotta Shakti Cloud official GPU VM, SLURM cluster and serverless GPU pricing register. Specific billing entity, INR payment rails, GST invoice, account eligibility and residency not confirmed. Pricing source is not evidence of payment acceptance.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/prepay-gemini-api/",
+    "status": "under-review",
+    "reason": "Gemini API Google AI Studio: separate prepay credit purchase through linked Cloud Billing account; higher usage tiers can switch future usage to postpaid. https://discuss.ai.google.dev/t/unable-to-retrieve-currency-gemini-api-billing-setup-error-in-india/198081 is a dated community report of Indian setup trouble, not universal rejection. Do not infer UPI from generic GCP billing.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.hostinger.com/support/1583236-what-payment-methods-are-available-at-hostinger/",
+    "status": "under-review",
+    "reason": "Hostinger India regional billing: UPI and cards, INR AutoPay mandate at checkout, existing account currency/brand cannot be changed. https://www.hostinger.com/in/payment-methods confirms regional payment options. Specific hosting/VPS/domain purchase and renewal behavior requires product-level evidence; no checkout test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://vercel.com/docs/plans/pro-plan/billing",
+    "status": "under-review",
+    "reason": "Vercel Pro monthly subscription, automatic card charging and invoice history; prices displayed in USD at https://vercel.com/pricing. Indian card mandate support, UPI and GSTIN unverified.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.railway.com/pricing/faqs",
+    "status": "under-review",
+    "reason": "Railway subscription FAQ describes credit cards only for plan subscriptions; pricing and usage in https://docs.railway.com/pricing. Indian issuer acceptance untested. Do not infer other payment paths.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.hetzner.com/general/billing-and-account-management/billing-at-hetzner/payment-overview/",
+    "status": "under-review",
+    "reason": "General Hetzner invoice options include bank transfer, cards and PayPal depending on account. Exact product and Indian eligibility unresolved.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://developers.cloudflare.com/r2/reference/data-location/",
+    "status": "under-review",
+    "reason": "R2 documents geographic location hints and guaranteed jurisdictions (EU, US, FedRAMP); no India-specific jurisdiction listed. Pricing change announced for 2027 at https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/; not current price.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing",
+    "status": "under-review",
+    "reason": "Individual Copilot billing documentation gives monthly AI Credits. General India payment documentation https://docs.github.com/en/billing/how-tos/set-up-payment/india-one-time-payments is not proof of Copilot-specific mandate or actual transaction.",
+    "checked_on": "2026-12-16"
   }
 ]
