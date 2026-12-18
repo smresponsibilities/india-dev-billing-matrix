@@ -238,5 +238,17 @@
     "status": "under-review",
     "reason": "Claude API/Console distinct from paid Claude web plan: official docs retrieved 2026-12-16 describe prepaid credits, optional threshold auto-reload, one-year expiry and monthly invoicing for contracted organizations. https://support.claude.com/en/articles/16608069-understanding-your-claude-api-invoices documents receipts, Stripe invoicing and prospective-only billing detail changes. India supported per https://www.anthropic.com/legal/supported-regions; India-specific settlement currency, card mandate, GSTIN, invoice entity and UPI unverified. No purchase performed.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.zoho.com/in/billing/pricing/",
+    "status": "under-review",
+    "reason": "Official Zoho Billing India pricing retrieved 2026-12-19: Standard ₹1,499 monthly or ₹1,249/org/month billed annually; Premium ₹3,499 monthly or ₹2,999/org/month billed annually. Prices are explicitly exclusive of GST; plans include GST-compliant invoicing and reports. Payment rails, GSTIN treatment on Zoho's own invoice, issuer entity, card mandate behavior and actual checkout were not tested.",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "url": "https://razorpay.com/invoices/",
+    "status": "under-review",
+    "reason": "Official Razorpay Invoices page retrieved 2026-12-19 documents GST-based invoices and invoice APIs. Pricing shown for the broader Razorpay payments service is 2% standard platform fee with GST applicable, ₹0 setup and ₹0 annual maintenance; some instruments are listed at 3%. Treat payment-gateway pricing separately from invoice-API pricing; invoice-specific API fees, settlement timing, account eligibility and actual checkout remain unverified. No purchase performed.",
+    "checked_on": "2026-12-19"
   }
 ]
