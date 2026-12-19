@@ -250,5 +250,29 @@
     "status": "under-review",
     "reason": "Official Razorpay Invoices page retrieved 2026-12-19 documents GST-based invoices and invoice APIs. Pricing shown for the broader Razorpay payments service is 2% standard platform fee with GST applicable, ₹0 setup and ₹0 annual maintenance; some instruments are listed at 3%. Treat payment-gateway pricing separately from invoice-API pricing; invoice-specific API fees, settlement timing, account eligibility and actual checkout remain unverified. No purchase performed.",
     "checked_on": "2026-12-19"
+  },
+  {
+    "url": "https://exotel.com/pricing/business-phone-system/",
+    "status": "under-review",
+    "reason": "Official Exotel India pricing retrieved 2026-12-19: Dabbler ₹9,999/5 months, Believer ₹19,999/11 months and Influencer ₹49,499/11 months bundle rental plus usage credits, with 1 credit = ₹1; plans include Voice, SMS and WhatsApp APIs. SMS pricing starts at ₹0.18 at the stated volume and the page explicitly says GST applies. Voice pulse rates, GST treatment of every bundle component, KYC/DLT costs, ExoPhone-specific charges and actual checkout/invoice behavior remain untested.",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "url": "https://msg91.com/in/pricing/sms",
+    "status": "under-review",
+    "reason": "Official MSG91 India SMS pricing retrieved 2026-12-19 publishes volume tiers: 5,000 SMS at ₹0.25 each, 30,000 at ₹0.18 and 9,62,500 at ₹0.16, with the 30,000 example shown as ₹5,400 +18% GST. Developer documentation confirms SMS/OTP APIs and DLT setup. Sender/DLT costs, failed-message edge cases, invoice GSTIN treatment and actual checkout remain untested.",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "url": "https://msg91.com/in/pricing/whatsapp",
+    "status": "under-review",
+    "reason": "Official MSG91 India WhatsApp API pricing retrieved 2026-12-19 states ₹0 subscription for the first two months, then ₹500/month per WhatsApp number, Meta message charges passed through without MSG91 markup, and 18% GST. APIs/webhooks/templates/media are stated to have no extra feature fee. Meta category rates, older-log fees, onboarding eligibility, invoice GSTIN treatment and actual checkout remain untested.",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "url": "https://www.cashfree.com/payment-gateway-charges/",
+    "status": "under-review",
+    "reason": "Official Cashfree payment-gateway pricing retrieved 2026-12-19 advertises a current limited-period 0% offer versus 1.95% pricing for eligible new merchants up to the stated GMV threshold, zero setup fee, and enterprise custom pricing. Cashfree describes TDR as deducted per successful transaction and platform fees as separately agreed for hosted checkout/plugins/SDKs/dashboard/reports. Offer eligibility, applicable GST, instrument-specific rates, settlement charges, invoice GSTIN treatment and actual checkout remain untested.",
+    "checked_on": "2026-12-19"
   }
 ]
